@@ -271,3 +271,13 @@ a.card:hover .more svg{transform:translateX(-5px)}
 .drawer-acct-links .acct-logout{grid-column:1/-1;background:var(--cream);color:var(--plum);border-color:var(--cream)}
 .drawer-acct-links .acct-logout .acct-ic{color:var(--plum)}
 @media (max-width:640px){.acct-name,.acct-chev{display:none}.acct-btn,[dir=rtl] .acct-btn{padding:4px;min-height:48px;min-width:48px;justify-content:center}}
+
+/* ---------- Public site: temporary team-login button ---------- */
+.team-fab{position:fixed;z-index:50;inset-block-end:max(18px,env(safe-area-inset-bottom));inset-inline-start:18px;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 16px 6px 8px;padding-inline:8px 16px;border-radius:var(--r-pill);background:var(--white);color:var(--plum);border:2px dashed var(--plum);font:600 var(--fs-small) var(--font-ui);text-decoration:none;box-shadow:0 6px 18px color-mix(in srgb,var(--plum) 18%,transparent)}
+.team-fab .ic{width:30px;height:30px;border-radius:50%;background:var(--plum);color:var(--saffron);display:grid;place-items:center}
+.team-fab .ic svg{width:16px;height:16px}
+.team-fab small{font-size:.68rem;background:var(--saffron);border-radius:var(--r-pill);padding:1px 7px}
+.team-fab:hover{border-style:solid}
+
+@media (max-width:720px){.team-fab .t{display:none}.team-fab{padding:6px}}
+@media print{.team-fab{display:none}}

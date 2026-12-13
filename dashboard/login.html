@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-title-ar="دخول الفريق · لوحة هي Shapes" data-title-en="Team login · هي Shapes dashboard">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>دخول الفريق · لوحة هي Shapes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&display=swap">
+<link rel="preload" href="../fonts/AbdElradyPro-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/dashboard.css">
+<script>try{if(localStorage.getItem('he-lang')==='en'){document.documentElement.lang='en';document.documentElement.dir='ltr'}}catch(e){}</script>
+</head>
+<body class="dbody">
+<a class="skip" href="#main" data-en="Skip to content">تخطي إلى المحتوى</a>
+
+<div class="demo-bar" role="note">
+  <b data-en="DEMO">نسخة تجريبية</b>
+  <span data-en="Prototype only: no real server or login is connected. Accounts and data are sample data stored in this browser.">نموذج أولي: مفيش سيرفر ولا تسجيل دخول حقيقي متوصل. الحسابات والبيانات وهمية ومحفوظة في المتصفح ده بس.</span>
+  <button type="button" data-lang-toggle data-en="العربية">English</button>
+</div>
+
+<main id="main" class="tl">
+  <section class="tl-art">
+    <a class="db-brand" href="../index.html" aria-label="الرجوع للموقع" data-en-aria-label="Back to the website">
+      <span class="lg"><img src="../assets/he-shapes-logo.png" alt="هي Shapes" width="480" height="439"></span>
+      <span><b data-en="Team dashboard">لوحة الفريق</b><small data-en="Restricted access">دخول مقيّد</small></span>
+    </a>
+    <h1 data-en="The space where the <em>team</em> shapes هي">المساحة اللي <em>الفريق</em> بيشكّل منها هي</h1>
+    <p data-en="For the هي team only. Visitor accounts from the website cannot sign in here.">للفريق بس. حسابات الزائرات على الموقع مش بتدخل من هنا.</p>
+    <span class="blob" aria-hidden="true"></span><span class="blob2" aria-hidden="true"></span>
+  </section>
+
+  <section class="tl-form">
+    <div class="tl-card" id="loginView">
+      <div>
+        <h2 data-en="Team login">دخول الفريق</h2>
+        <p class="tiny" data-en="Separate from the visitors' login on the website.">منفصل عن دخول الزائرات على الموقع.</p>
+      </div>
+
+      <div class="tl-demo">
+        <strong data-en="Try a demo account (password: Team2026)">جرّبي حساب تجريبي (كلمة السر: Team2026)</strong>
+        <div class="who">
+          <button class="btn btn--sm btn--plum" type="button" data-demo="mona@team.example" data-en="Admin">مديرة</button>
+          <button class="btn btn--sm btn--ghost" type="button" data-demo="reem@team.example" data-en="Content editor">محررة محتوى</button>
+          <button class="btn btn--sm btn--ghost" type="button" data-demo="yasmin@team.example" data-en="Moderator">مشرفة مجتمع</button>
+        </div>
+        <span class="tiny" data-en="Roles are examples only and still need team confirmation. To see “access denied”, try any other email, e.g. salma.ahmed@example.com (a visitor account).">الأدوار أمثلة ولسه محتاجة تأكيد الفريق. عشان تشوفي «رفض الوصول» جرّبي أي إيميل تاني، زي salma.ahmed@example.com (حساب زائرة).</span>
+      </div>
+
+      <div class="tl-alert" id="alert" role="alert" hidden></div>
+
+      <form class="form" id="loginForm" novalidate>
+        <div class="fld">
+          <label for="em" data-en="Team email">إيميل الفريق</label>
+          <input id="em" name="email" type="email" dir="ltr" autocomplete="username" required>
+        </div>
+        <div class="fld">
+          <label for="pw" data-en="Password">كلمة السر</label>
+          <input id="pw" name="password" type="password" dir="ltr" autocomplete="current-password" required>
+        </div>
+        <button class="btn btn--lg" type="submit" data-en="Log in to the dashboard">ادخلي اللوحة</button>
+      </form>
+      <div class="tl-links">
+        <a href="../index.html" data-en="← Back to the website">→ رجوع للموقع</a>
+        <a href="../login.html" data-en="Visitor login">دخول الزائرات</a>
+      </div>
+    </div>
+
+    <div class="tl-card" id="deniedView" hidden>
+      <div>
+        <h2 tabindex="-1" id="deniedH" data-en="Access denied">مفيش صلاحية دخول</h2>
+        <p id="deniedP"></p>
+      </div>
+      <form class="form" id="reqForm" novalidate>
+        <p class="tiny" data-en="You can ask a dashboard admin for access. (Demo: the request is kept in this browser and nobody is notified.)">ممكن تطلبي صلاحية من مديرة اللوحة. (تجريبي: الطلب بيتحفظ في المتصفح ده ومحدش بيوصله إشعار.)</p>
+        <div class="fld"><label for="rqName" data-en="Your name">اسمك</label><input id="rqName" required></div>
+        <div class="fld"><label for="rqEmail" data-en="Email">الإيميل</label><input id="rqEmail" type="email" dir="ltr" required></div>
+        <div class="fld"><label for="rqWhy" data-en="Why do you need access?">محتاجة الصلاحية ليه؟</label><textarea id="rqWhy" rows="3"></textarea></div>
+        <div class="tl-alert" id="rqErr" role="alert" hidden></div>
+        <button class="btn" type="submit" data-en="Request access">اطلبي صلاحية</button>
+      </form>
+      <div class="tl-alert tl-ok" id="rqDone" role="status" hidden></div>
+      <div class="tl-links"><a href="#" id="backLogin" data-en="Try another account">جرّبي حساب تاني</a><a href="../index.html" data-en="Back to the website">رجوع للموقع</a></div>
+    </div>
+  </section>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../js/i18n.js"></script>
+<script src="../js/dashboard-data.js"></script>
+<script src="../js/dashboard-store.js"></script>
+<script src="../js/dashboard-login.js"></script>
+</body>
+</html>

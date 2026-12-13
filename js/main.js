@@ -390,4 +390,20 @@
   const yr = () => { $('#yr').textContent = window.HE.num(new Date().getFullYear()); };
   yr();
   window.HE.onChange(yr);
+
+  /* ---------- TEMPORARY (demo): link to the separate Team Dashboard login ----------
+     Team login is NOT the visitors' account login. Remove this block before launch. */
+  if (!$('.team-fab')) {
+    const fab = document.createElement('a');
+    fab.className = 'team-fab';
+    fab.href = 'dashboard/login.html';
+    const setFab = () => {
+      const en = window.HE.lang === 'en';
+      fab.innerHTML = `<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></span><span class="t">${en ? 'Team dashboard' : 'لوحة الفريق'}</span><small>${en ? 'Demo' : 'تجريبي'}</small>`;
+      fab.setAttribute('aria-label', en ? 'Team dashboard login (temporary demo link)' : 'دخول لوحة الفريق (رابط تجريبي مؤقت)');
+    };
+    setFab();
+    window.HE.onChange(setFab);
+    document.body.appendChild(fab);
+  }
 }
