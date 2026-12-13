@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-title-ar="لوحة الفريق · هي Shapes" data-title-en="Team dashboard · هي Shapes">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>لوحة الفريق · هي Shapes</title>
+<meta name="claude:search" content="Team Dashboard demo: Overview, Content management, Moderation, Applications, Notifications, Team & permissions, Activity log. Separate from public accounts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&display=swap">
+<link rel="preload" href="../fonts/AbdElradyPro-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/dashboard.css">
+<script>try{if(localStorage.getItem('he-lang')==='en'){document.documentElement.lang='en';document.documentElement.dir='ltr'}}catch(e){}
+try{if(!localStorage.getItem('he-team-session'))location.replace('login.html?next='+encodeURIComponent(location.hash||'#overview'))}catch(e){}</script>
+</head>
+<body class="dbody">
+<a class="skip" href="#view" data-en="Skip to content">تخطي إلى المحتوى</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="3.75"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></symbol>
+  <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-inbox" viewBox="0 0 24 24"><path d="M3 13l3-8h12l3 8v6H3z"/><path d="M3 13h5l1 3h6l1-3h5"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0112 0v5l2 2H4z"/><path d="M10 20a2 2 0 004 0"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c1-3.5 3.5-5.5 6.5-5.5s5.5 2 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 010 6.8M18 14.8c1.8.8 3 2.6 3.5 5.2"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2M3 13h18"/></symbol>
+  <symbol id="i-page" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8M8 13h5"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></symbol>
+  <symbol id="i-exit" viewBox="0 0 24 24"><path d="M10 4H5v16h5M14 8l4 4-4 4M18 12H9"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M10 17h10"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+  <symbol id="i-eyeoff" viewBox="0 0 24 24"><path d="M3 3l18 18M10.6 6.1A9.8 9.8 0 0112 6c6 0 10 6 10 6a17 17 0 01-3.2 3.8M6.6 7.6C4 9.3 2 12 2 12s4 7 10 7a9.6 9.6 0 004.2-1"/><path d="M9.9 10.1a3 3 0 004 4"/></symbol>
+  <symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+</defs></svg>
+
+<div class="demo-bar" role="note">
+  <b data-en="DEMO">نسخة تجريبية</b>
+  <span data-en="Prototype only: all names, posts and applications are sample data. Nothing is sent to a server; changes are saved in this browser only.">نموذج أولي: كل الأسماء والبوستات والطلبات بيانات وهمية. مفيش حاجة بتتبعت لسيرفر، والتعديلات بتتحفظ في المتصفح ده بس.</span>
+  <button type="button" id="resetDemo" data-en="Reset demo data">رجّعي البيانات التجريبية</button>
+</div>
+
+<div class="db">
+  <aside class="db-side" id="side" aria-label="قائمة اللوحة" data-en-aria-label="Dashboard menu">
+    <a class="db-brand" href="#overview">
+      <span class="lg"><img src="../assets/he-shapes-logo.png" alt="هي Shapes" width="480" height="439"></span>
+      <span><b data-en="Team dashboard">لوحة الفريق</b><small data-en="Restricted">دخول مقيّد</small></span>
+    </a>
+    <nav aria-label="أقسام اللوحة" data-en-aria-label="Dashboard sections"><ul class="db-nav" id="nav"></ul></nav>
+    <div class="db-later">
+      <p class="db-group" data-en="Later release">إصدار لاحق</p>
+      <ul class="db-nav" id="later"></ul>
+    </div>
+    <div class="db-me" id="me"></div>
+  </aside>
+
+  <div class="db-main">
+    <header class="db-top">
+      <button class="tbtn db-menu" id="menuBtn" aria-controls="side" aria-expanded="false" aria-label="فتح القائمة" data-en-aria-label="Open menu"><svg class="i"><use href="#i-menu"/></svg></button>
+      <nav class="crumb" id="crumb" aria-label="مسار الصفحة" data-en-aria-label="Breadcrumb"></nav>
+      <span class="sp"></span>
+      <a class="tbtn" id="bell" href="#notifications" aria-label="الإشعارات" data-en-aria-label="Notifications"><svg class="i"><use href="#i-bell"/></svg></a>
+      <button class="tbtn" type="button" data-lang-toggle><svg class="i"><use href="#i-globe"/></svg><span data-en="العربية">English</span></button>
+      <a class="tbtn" href="../index.html" target="_blank" rel="noopener"><svg class="i"><use href="#i-ext"/></svg><span data-en="View site">الموقع</span></a>
+    </header>
+    <main class="db-content" id="view" tabindex="-1"></main>
+  </div>
+</div>
+
+<div class="dlg" id="dlg" role="dialog" aria-modal="true" aria-labelledby="dlgH" hidden>
+  <div class="dlg-box"><h2 id="dlgH"></h2><div id="dlgB"></div><div class="dlg-acts" id="dlgA"></div></div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../js/i18n.js"></script>
+<script src="../js/dashboard-data.js"></script>
+<script src="../js/dashboard-store.js"></script>
+<script src="../js/dashboard.js"></script>
+</body>
+</html>
