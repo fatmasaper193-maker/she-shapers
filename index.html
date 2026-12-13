@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>هي Shapes الرئيسية</title>
+<meta name="claude:search" content="Bilingual Arabic and English homepage for a women's empowerment platform. A full-bleed crowd of illustrated smiling women fills the hero with a big cream heart holding the headline and buttons, followed by colour-blocked sections for programmes, safe spaces, ways to join, partners, impact and events. It has a language switch, a floating assistant chat that answers questions about the platform, and a persistent get-help button with quick exit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&display=swap">
+<link rel="preload" href="fonts/AbdElradyPro-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/assistant.css">
+<script>try{if(localStorage.getItem('he-lang')==='en'){document.documentElement.lang='en';document.documentElement.dir='ltr'}}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main" data-en="Skip to content">تخطي إلى المحتوى</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v16M7 20h10M5 7h14M7 7l-3 6a3 3 0 006 0zM17 7l-3 6a3 3 0 006 0z"/></symbol>
+    <symbol id="i-life" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M5.6 5.6l3.6 3.6M14.8 14.8l3.6 3.6M18.4 5.6l-3.6 3.6M9.2 14.8l-3.6 3.6"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8M8 13h5"/></symbol>
+    <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2M3 13h18"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-online" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
+    <symbol id="i-exit" viewBox="0 0 24 24"><path d="M10 4H5v16h5M14 8l4 4-4 4M18 12H9"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M10 17h10"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M20 12L4 4l3 8-3 8zM7 12h7" transform="rotate(180 12 12)"/></symbol>
+  </defs>
+</svg>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="هي Shapes، الصفحة الرئيسية" data-en-aria-label="هي Shapes, home">
+      <picture><source srcset="assets/he-shapes-logo.webp" type="image/webp"><img src="assets/he-shapes-logo.png" alt="هي Shapes" width="480" height="439"></picture>
+    </a>
+    <nav class="nav" aria-label="القائمة الرئيسية" data-en-aria-label="Main menu">
+      <a href="#top" aria-current="page" data-en="Home">الرئيسية</a>
+      <a href="about.html" data-en="About us">من نحن</a>
+      <a href="community.html" data-en="Girls' community">مجتمع البنات</a>
+      <a href="#events" data-en="Events">الفعاليات</a>
+      <a href="#stories" data-soon="stories" data-en="Stories">القصص</a>
+    </nav>
+    <div class="hdr-cta">
+      <button class="lang-btn" type="button" data-lang-toggle aria-label="Switch to English" data-en-aria-label="التحويل للعربية"><svg class="i"><use href="#i-globe"/></svg><span lang="en" data-en="عربي" data-en-lang="ar">English</span></button>
+      <a class="btn btn--ghost btn--sm" href="#login" data-soon="login" data-en="Log in">دخول</a>
+      <a class="btn btn--sm" href="#join" data-en="Join us">انضمي إلينا</a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة" data-en-aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg class="i"><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="القائمة" data-en-aria-label="Menu">
+  <div class="drawer-top">
+    <button class="lang-btn lang-btn--dark" type="button" data-lang-toggle aria-label="Switch to English" data-en-aria-label="التحويل للعربية"><svg class="i"><use href="#i-globe"/></svg><span lang="en" data-en="عربي" data-en-lang="ar">English</span></button>
+    <button class="close" id="drawerClose" aria-label="إغلاق القائمة" data-en-aria-label="Close menu"><svg class="i"><use href="#i-x"/></svg></button>
+  </div>
+  <nav aria-label="القائمة على الموبايل" data-en-aria-label="Mobile menu">
+    <a href="#top" data-en="Home">الرئيسية</a>
+    <a href="about.html" data-en="About us">من نحن</a>
+    <a href="community.html" data-en="Girls' community">مجتمع البنات</a>
+    <a href="#events" data-en="Events">الفعاليات</a>
+    <a href="#stories" data-soon="stories" data-en="Stories">القصص</a>
+    <a href="#join" data-en="Join us">انضمي إلينا</a>
+  </nav>
+  <a class="btn btn--cream btn--lg" href="#login" data-soon="login" data-en="Log in (optional)">دخول (اختياري)</a>
+</div>
+
+<main id="main">
+
+<section class="hero" id="top" aria-labelledby="hero-h">
+  <div class="crowd" id="crowd" aria-hidden="true"></div>
+  <div class="heart">
+    <svg class="heart-shape" viewBox="0 0 100 90" preserveAspectRatio="none" aria-hidden="true"><path d="M50 89C21 68 0 50 0 26.5 0 11 11.5 0 26 0c10.5 0 19 5.5 24 14.5C55 5.5 63.5 0 74 0c14.5 0 26 11 26 26.5C100 50 79 68 50 89z"/></svg>
+    <div class="heart-in">
+      <svg class="doodle-heart" viewBox="0 0 40 36" aria-hidden="true"><path d="M20 33C9 25 3 19 3 11.5 3 6.5 7 3 11.5 3c3.6 0 6.6 2 8.5 5 1.9-3 4.9-5 8.5-5C33 3 37 6.5 37 11.5 37 19 31 25 20 33z" fill="none" stroke="var(--coral)" stroke-width="3" stroke-linejoin="round"/></svg>
+      <h1 id="hero-h" data-en="Here, women are heard, at ease, and shaping the world <span class=&quot;hl&quot;>with their own hands</span>">هنا الست بتتسمع، وتتبسط، وتتشكل الدنيا <span class="hl">بإيديها</span></h1>
+      <p class="lead" data-en="A space to be yourself, learn, express yourself, and reach real opportunities and support.">مساحة ليكي تكوني على طبيعتك، تتعلمي، تعبري عن نفسك، وتوصلي لفرص ودعم حقيقي.</p>
+      <div class="hero-ctas">
+        <a class="btn btn--lg" href="#explore"><span data-en="Explore your space">اكتشفي مساحتك</span> <svg class="i i-dir"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--ghost btn--lg" href="#join" data-en="Be part of هي">كوني جزءًا من هي</a>
+      </div>
+      <span class="hero-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+    </div>
+  </div>
+</section>
+
+<div class="ribbon" aria-hidden="true">
+  <div class="ribbon-track">
+    <span data-en="Leadership <i class=&quot;dia&quot;></i> Skills <i class=&quot;dia dia--coral&quot;></i> Opportunities <i class=&quot;dia dia--teal&quot;></i> Support <i class=&quot;dia&quot;></i> Safe space <i class=&quot;dia dia--coral&quot;></i> Your voice matters <i class=&quot;dia dia--teal&quot;></i>">قيادة <i class="dia"></i> مهارات <i class="dia dia--coral"></i> فرص <i class="dia dia--teal"></i> دعم <i class="dia"></i> مساحة آمنة <i class="dia dia--coral"></i> صوتك مسموع <i class="dia dia--teal"></i></span>
+    <span data-en="Leadership <i class=&quot;dia&quot;></i> Skills <i class=&quot;dia dia--coral&quot;></i> Opportunities <i class=&quot;dia dia--teal&quot;></i> Support <i class=&quot;dia&quot;></i> Safe space <i class=&quot;dia dia--coral&quot;></i> Your voice matters <i class=&quot;dia dia--teal&quot;></i>">قيادة <i class="dia"></i> مهارات <i class="dia dia--coral"></i> فرص <i class="dia dia--teal"></i> دعم <i class="dia"></i> مساحة آمنة <i class="dia dia--coral"></i> صوتك مسموع <i class="dia dia--teal"></i></span>
+  </div>
+</div>
+
+<section class="band" id="about" aria-labelledby="what-h">
+  <div class="wrap">
+    <div class="sh sh--split">
+      <div>
+        <span class="kicker"><span class="dots" aria-hidden="true"><i class="dia"></i><i class="dia dia--coral"></i></span><span data-en="What we do">بنعمل إيه</span></span>
+        <h2 id="what-h" data-en="Four ways we grow together">أربع طرق بنكبر بيها سوا</h2>
+      </div>
+      <p class="sh-aside" data-en="Programmes, workshops and spaces designed with women, not just for them.">برامج وورش ومساحات مصممة مع البنات، مش ليهم بس.</p>
+    </div>
+    <div class="pillars">
+      <article class="pillar">
+        <div class="txt">
+          <h3 data-en="Leadership">القيادة</h3>
+          <p data-en="Workshops and meetups that build your confidence and bring out the leader in you, at home, at work and in your community.">ورش ولقاءات بتبني ثقتك، وبتطلّع القائدة اللي جواكِ في بيتك وشغلك ومجتمعك.</p>
+          <div class="tags"><span class="chip" data-en="Leadership workshops">ورش قيادة</span><span class="chip" data-en="Inspiring meetups">لقاءات ملهمات</span></div>
+        </div>
+        <svg class="glyph" viewBox="0 0 120 120" aria-hidden="true"><path d="M28 116V66a32 32 0 0164 0v50z" fill="var(--cream)"/><rect x="47" y="10" width="26" height="26" rx="7" transform="rotate(45 60 23)" fill="var(--saffron)"/><rect x="84" y="40" width="14" height="14" rx="4" transform="rotate(45 91 47)" fill="var(--coral)"/><circle cx="60" cy="74" r="12" fill="var(--violet)"/></svg>
+      </article>
+      <article class="pillar">
+        <div class="txt">
+          <h3 data-en="Skills &amp; opportunities">المهارات والفرص</h3>
+          <p data-en="Hand-picked trainings, jobs and grants, with filters like remote, no experience needed, and flexible hours.">تدريبات ووظائف ومنح مختارة، بفلاتر زي: عن بُعد، من غير خبرة، وساعات مرنة.</p>
+          <div class="tags"><span class="chip" data-en="Jobs">وظائف</span><span class="chip" data-en="Trainings">تدريبات</span><span class="chip" data-en="Grants">منح</span></div>
+        </div>
+        <svg class="glyph" viewBox="0 0 120 120" aria-hidden="true"><rect x="10" y="74" width="28" height="40" rx="10" fill="var(--cream)"/><rect x="46" y="50" width="28" height="64" rx="10" fill="var(--violet)"/><rect x="82" y="26" width="28" height="88" rx="10" fill="var(--plum)"/><rect x="88" y="2" width="16" height="16" rx="4" transform="rotate(45 96 10)" fill="var(--coral)"/></svg>
+      </article>
+      <article class="pillar">
+        <div class="txt">
+          <h3 data-en="Support &amp; safe space">الدعم والمساحة الآمنة</h3>
+          <p data-en="A place to ask and share under a nickname or anonymously. Every post is reviewed before it goes live.">مكان تسألي وتحكي فيه باسم مستعار أو من غير اسم، وكل مشاركة بتتراجع قبل ما تتنشر.</p>
+          <div class="tags"><span class="chip" data-en="Anonymous">مجهولة الهوية</span><span class="chip" data-en="Reviewed before posting">مراجعة قبل النشر</span></div>
+        </div>
+        <svg class="glyph" viewBox="0 0 120 120" aria-hidden="true"><path d="M10 114V60a50 50 0 01100 0v54z" fill="none" stroke="var(--plum)" stroke-width="6"/><circle cx="48" cy="80" r="24" fill="var(--plum)"/><circle cx="74" cy="80" r="24" fill="var(--cream)" opacity=".92"/><rect x="53" y="26" width="14" height="14" rx="4" transform="rotate(45 60 33)" fill="var(--saffron)"/></svg>
+      </article>
+      <article class="pillar">
+        <div class="txt">
+          <h3 data-en="Voice &amp; breaking stereotypes">الصوت وتغيير الصورة النمطية</h3>
+          <p data-en="Real stories and awareness campaigns that break old moulds and make your voice heard and respected.">قصص حقيقية وحملات توعية بتكسر القوالب الجاهزة، وبتخلي صوتك مسموع ومحترم.</p>
+          <div class="tags"><span class="chip" data-en="Stories">قصص</span><span class="chip" data-en="Awareness campaigns">حملات توعية</span></div>
+        </div>
+        <svg class="glyph" viewBox="0 0 120 120" aria-hidden="true"><path d="M60 8a52 52 0 0152 52v52H60A52 52 0 0160 8z" fill="var(--plum)"/><rect x="30" y="54" width="14" height="14" rx="4" transform="rotate(45 37 61)" fill="var(--cream)"/><rect x="53" y="54" width="14" height="14" rx="4" transform="rotate(45 60 61)" fill="var(--saffron)"/><rect x="76" y="54" width="14" height="14" rx="4" transform="rotate(45 83 61)" fill="var(--coral)"/></svg>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band band--plum explore" id="explore" aria-labelledby="explore-h">
+  <div class="deco" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="sh">
+      <span class="kicker" style="color:var(--saffron)"><span class="dots" aria-hidden="true"><i class="dia"></i><i class="dia dia--coral"></i></span><span data-en="Community &amp; Growth">مجتمع ونمو</span></span>
+      <h2 id="explore-h" data-en="Explore your space">اكتشفي مساحتك</h2>
+      <p data-en="Five spaces open to you. Read, try and ask for help without an account. Your activity in the labs and on the help page is never stored.">خمس مساحات مفتوحة ليكِ. اقرئي وجرّبي واطلبي مساعدة من غير حساب، ونشاطك في المعامل وصفحة المساعدة مش بيتسجل.</p>
+    </div>
+    <div class="spaces">
+      <a class="card space" href="#digital-safety" data-soon="safety">
+        <div class="top"><span class="ico"><svg class="i" style="width:34px;height:34px"><use href="#i-shield"/></svg></span></div>
+        <h3 data-en="Digital safety">الأمان الرقمي</h3>
+        <p data-en="Interactive labs: live the scenario, make a choice, see the outcome and the safety steps. No blame, no fear.">معامل تفاعلية بتعيشي فيها الموقف، تختاري، وتشوفي النتيجة وخطوات الأمان. من غير لوم ولا تخويف.</p>
+        <ul class="labs">
+          <li><i class="dia dia--teal" aria-hidden="true"></i><span data-en="Cyberbullying">التنمر الإلكتروني</span></li>
+          <li><i class="dia dia--teal" aria-hidden="true"></i><span data-en="Account hacking">اختراق الحسابات</span></li>
+          <li><i class="dia dia--teal" aria-hidden="true"></i><span data-en="Blackmail">الابتزاز</span></li>
+          <li><i class="dia dia--teal" aria-hidden="true"></i><span data-en="AI-generated fake photos">الصور المزيفة بالذكاء الاصطناعي</span></li>
+        </ul>
+        <span class="more"><span data-en="Learn &amp; protect yourself">تعلّمي واحمي نفسك</span> <svg class="i i-dir"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a class="card space" href="#rights" data-soon="rights">
+        <div class="top"><span class="ico"><svg class="i" style="width:34px;height:34px"><use href="#i-scale"/></svg></span></div>
+        <h3 data-en="Rights hub">مركز الحقوق</h3>
+        <p data-en="Your rights by situation, in plain language: the relevant law, what to do, documents needed, and where to go.">حقوقك حسب الموقف، بلغة بسيطة: القانون اللي يخصك، تعملي إيه، المستندات المطلوبة، وتروحي فين.</p>
+        <div class="flow"><span data-en="Situation">الموقف</span><i></i><span data-en="Law">القانون</span><i></i><span data-en="What to do">تعملي إيه</span><i></i><span data-en="Documents">المستندات</span><i></i><span data-en="Where to go">تروحي فين</span></div>
+        <p class="chip" style="align-self:start"><svg class="i" style="width:14px;height:14px"><use href="#i-check"/></svg><span data-en="Every page shows its last-checked date">كل صفحة عليها تاريخ آخر مراجعة</span></p>
+        <span class="more"><span data-en="Know your rights">اعرفي حقوقك</span> <svg class="i i-dir"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a class="card space" href="#get-help" data-open-help>
+        <div class="top"><span class="ico"><svg class="i" style="width:34px;height:34px"><use href="#i-life"/></svg></span></div>
+        <h3 data-en="Need help">محتاجة مساعدة</h3>
+        <p data-en="Immediate safety steps, how to preserve evidence, securing accounts, and official and support contacts.">خطوات أمان فورية، إزاي تحفظي الأدلة، تأمين الحسابات، والجهات الرسمية وجهات الدعم.</p>
+        <span class="more"><span data-en="Open the help page">افتحي صفحة المساعدة</span> <svg class="i i-dir"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a class="card space" href="safe-space.html">
+        <div class="top"><span class="ico"><svg class="i" style="width:34px;height:34px"><use href="#i-chat"/></svg></span></div>
+        <h3 data-en="Safe space">المساحة الآمنة</h3>
+        <p data-en="Ask or share under a nickname or anonymously. The rules come before your first post, and any reply can be reported.">اسألي أو احكي باسم مستعار أو من غير اسم. القواعد قدامك قبل أول مشاركة، وأي رد تقدري تبلّغي عنه.</p>
+        <span class="more"><span data-en="Share safely">شاركي بأمان</span> <svg class="i i-dir"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a class="card space" href="opportunities.html">
+        <div class="top"><span class="ico"><svg class="i" style="width:34px;height:34px"><use href="#i-brief"/></svg></span></div>
+        <h3 data-en="Opportunities">الفرص</h3>
+        <p data-en="Jobs, trainings and grants, filtered by near me, remote, no experience, and open to women with disabilities.">وظائف وتدريبات ومنح، بفلاتر: قريبة مني، عن بُعد، من غير خبرة، ومتاحة لذوات الإعاقة.</p>
+        <span class="more"><span data-en="Browse opportunities">تصفحي الفرص</span> <svg class="i i-dir"><use href="#i-arrow"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="band band--rose join" id="join" aria-labelledby="join-h">
+  <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70C240 0 480 120 720 60S1200 0 1440 60" fill="none" stroke="var(--saffron)" stroke-width="14" vector-effect="non-scaling-stroke"/></svg>
+  <div class="wrap">
+    <div class="sh sh--split">
+      <div>
+        <span class="kicker"><span class="dots" aria-hidden="true"><i class="dia"></i><i class="dia dia--coral"></i></span><span data-en="Join us">انضمي إلينا</span></span>
+        <h2 id="join-h" data-en="Be part of هي">كوني جزءًا من هي</h2>
+      </div>
+      <p class="sh-aside" data-en="Pick the role that suits you. The form is short and adapts to your choice.">اختاري الدور اللي يناسبك. الفورم قصير، وبيتغير حسب اختيارك.</p>
+    </div>
+    <div class="roles">
+      <a class="role" href="#join-member" data-soon="member">
+        <div class="drop char" style="--fill:var(--violet)"><img src="assets/chars/c06.webp" alt="" loading="lazy"></div>
+        <h3 data-en="Member">عضوة</h3>
+        <p data-en="Learn, attend events, and save the opportunities you care about.">اتعلمي، احضري الفعاليات، واحفظي الفرص اللي تهمك.</p>
+        <span class="more"><span data-en="Join as a member">انضمي كعضوة</span> <svg class="i i-dir"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a class="role" href="#join-mentor" data-soon="mentor">
+        <div class="drop char" style="--fill:var(--saffron)"><img src="assets/chars/c05.webp" alt="" loading="lazy"></div>
+        <h3 data-en="Mentor">مرشدة</h3>
+        <p data-en="Share your experience with women just starting out.">شاركي خبرتك مع بنات لسه في أول الطريق.</p>
+        <span class="more"><span data-en="Join as a mentor">انضمي كمرشدة</span> <svg class="i i-dir"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a class="role" href="#join-volunteer" data-soon="volunteer">
+        <div class="drop char" style="--fill:var(--teal)"><img src="assets/chars/c08.webp" alt="" loading="lazy"></div>
+        <h3 data-en="Volunteer">متطوعة</h3>
+        <p data-en="Help organise events, content and campaigns.">ساعدي في تنظيم الفعاليات والمحتوى والحملات.</p>
+        <span class="more"><span data-en="Join as a volunteer">انضمي كمتطوعة</span> <svg class="i i-dir"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a class="role" href="#join-partner" data-soon="partner">
+        <div class="drop char" style="--fill:var(--coral)"><img src="assets/chars/c04.webp" alt="" loading="lazy"></div>
+        <h3 data-en="Partner">شريك</h3>
+        <p data-en="An organisation? Let's reach more women together.">مؤسسة أو جهة؟ خلّينا نوصل لعدد أكبر من البنات سوا.</p>
+        <span class="more"><span data-en="Request a partnership">اطلبي شراكة</span> <svg class="i i-dir"><use href="#i-arrow"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="partners" aria-labelledby="partners-h">
+  <div class="wrap">
+    <div class="sh sh--split">
+      <div>
+        <span class="kicker"><span class="dots" aria-hidden="true"><i class="dia"></i><i class="dia dia--coral"></i></span><span data-en="Our partners">شركاؤنا</span></span>
+        <h2 id="partners-h" data-en="Growing with partners who believe in us">بنكبر مع شركاء بيآمنوا بينا</h2>
+      </div>
+      <a class="link" href="#join-partner" data-soon="partner"><span data-en="Request a partnership">اطلبي شراكة</span> <svg class="i i-dir"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="partners-row" role="list">
+      <div class="p-slot p-slot--host" role="listitem"><span lang="en"><b>Global Shapers</b>Tanta Hub</span></div>
+      <div class="p-slot" role="listitem" data-en="Partner logo">شعار شريك</div>
+      <div class="p-slot" role="listitem" data-en="Partner logo">شعار شريك</div>
+      <div class="p-slot" role="listitem" data-en="Partner logo">شعار شريك</div>
+      <div class="p-slot" role="listitem" data-en="Partner logo">شعار شريك</div>
+      <div class="p-slot" role="listitem" data-en="Partner logo">شعار شريك</div>
+    </div>
+    <p class="sample-note" data-en="Logo spaces reserved: partners are shown only after the partnership is officially confirmed.">مكان الشعارات محجوز: بنعرض أي شريك بعد تأكيد الشراكة رسميًا فقط.</p>
+  </div>
+</section>
+
+<section class="band band--saffron" id="impact" aria-labelledby="impact-h">
+  <div class="wrap impact-grid">
+    <div>
+      <div class="sh" style="margin-block-end:0">
+        <span class="kicker"><span class="dots" aria-hidden="true"><i class="dia dia--violet"></i><i class="dia dia--coral"></i></span><span data-en="Our impact">أثرنا</span></span>
+        <h2 id="impact-h" data-en="Real numbers, or no numbers.">أرقام حقيقية، أو مفيش أرقام.</h2>
+        <p style="color:var(--plum)" data-en="We only show verified impact figures. They will appear here once the team has reviewed the data.">بنعرض الأثر بأرقام موثقة بس. أول ما الفريق يراجع البيانات، هتظهر هنا.</p>
+      </div>
+      <div class="verified"><svg class="i"><use href="#i-shield"/></svg><p data-en="Every number will show its source and last update date.">كل رقم هيكون معاه مصدره وتاريخ آخر تحديث.</p></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b class="pending" data-en="Soon">قريبًا</b><span data-en="Women who took part">بنات وستات شاركوا معانا</span></div>
+      <div class="stat"><b class="pending" data-en="Soon">قريبًا</b><span data-en="Workshops &amp; meetups held">ورشة ولقاء اتنفذوا</span></div>
+      <div class="stat"><b class="pending" data-en="Soon">قريبًا</b><span data-en="Training hours">ساعة تدريب</span></div>
+      <div class="stat"><b class="pending" data-en="Soon">قريبًا</b><span data-en="Opportunities shared">فرصة اتنشرت</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band band--teal" id="events" aria-labelledby="events-h">
+  <div class="wrap">
+    <div class="sh sh--split">
+      <div>
+        <span class="kicker"><span class="dots" aria-hidden="true"><i class="dia"></i><i class="dia dia--coral"></i></span><span data-en="Events">الفعاليات</span></span>
+        <h2 id="events-h" data-en="Upcoming events">الفعاليات الجاية</h2>
+      </div>
+      <a class="link" href="events.html"><span data-en="All events">كل الفعاليات</span> <svg class="i i-dir"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="ev-layout">
+      <div>
+        <div class="filters" role="group" aria-label="تصفية الفعاليات" data-en-aria-label="Filter events">
+          <button type="button" data-f="all" aria-pressed="true" data-en="All">الكل</button>
+          <button type="button" data-f="workshop" aria-pressed="false" data-en="Workshops">ورش</button>
+          <button type="button" data-f="meetup" aria-pressed="false" data-en="Meetups">لقاءات</button>
+          <button type="button" data-f="online" aria-pressed="false" data-en="Online">أونلاين</button>
+          <button type="button" data-f="inperson" aria-pressed="false" data-en="In person">حضوري</button>
+        </div>
+        <div class="ev-list" id="evList" aria-live="polite"></div>
+        <p class="sample-note" data-en="These events are design samples only, not real dates.">الفعاليات المعروضة أمثلة للتصميم فقط، ومش مواعيد حقيقية.</p>
+      </div>
+      <aside class="ev-promo" aria-labelledby="promo-h">
+        <h3 id="promo-h" data-en="Register to attend">سجّلي حضورك</h3>
+        <ol>
+          <li data-en="Pick an event">اختاري الفعالية</li>
+          <li data-en="Add your name and a way to reach you">اكتبي اسمك ووسيلة تواصل</li>
+          <li data-en="Get your confirmation and details">هيوصلك التأكيد والتفاصيل</li>
+        </ol>
+        <div class="art" aria-hidden="true">
+          <div class="drop char" style="--fill:var(--saffron);--ar:1/1.1"><img src="assets/chars/c09.webp" alt="" loading="lazy"></div>
+          <div class="drop char" style="--fill:var(--coral);--ar:1/1.1;border-radius:50%"><img src="assets/chars/c03.webp" alt="" loading="lazy"></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="band final" aria-labelledby="final-h">
+  <div class="wrap">
+    <div class="final-box">
+      <div>
+        <h2 id="final-h" data-en="Your place here is <span class=&quot;hl&quot;>saved.</span>">مكانك هنا <span class="hl">محجوز.</span></h2>
+        <p data-en="Start by reading, try a lab, or join the community. Every step is yours to choose, at your own pace.">ابدئي بالقراءة، جرّبي معمل، أو انضمي للمجتمع. كل خطوة بتختاريها إنتِ، وبالسرعة اللي تريحك.</p>
+        <div class="hero-ctas">
+          <a class="btn btn--saffron btn--lg" href="#join"><span data-en="Join us">انضمي إلينا</span> <svg class="i i-dir"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--ghost btn--lg" href="#explore" style="color:var(--cream);border-color:var(--cream)" data-en="Explore your space">اكتشفي مساحتك</a>
+        </div>
+      </div>
+      <div class="final-art" aria-hidden="true">
+        <div class="drop char a" style="--fill:var(--coral)"><img src="assets/chars/c01.webp" alt="" loading="lazy"></div>
+        <div class="drop char b" style="--fill:var(--saffron)"><img src="assets/chars/c07.webp" alt="" loading="lazy"></div>
+        <div class="drop char c" style="--fill:var(--teal)"><img src="assets/chars/c10.webp" alt="" loading="lazy"></div>
+        <span class="dots"><i class="dia"></i><i class="dia dia--coral"></i></span>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <span class="ftr-logo"><img src="assets/he-shapes-logo.png" alt="هي Shapes" width="480" height="439"></span>
+        <p style="max-width:36ch;opacity:.88" data-en="An Arabic platform empowering girls and women: skills, rights, digital safety, and a safe community. An initiative by Global Shapers Tanta Hub.">منصة عربية لتمكين البنات والستات: مهارات، حقوق، أمان رقمي، ومجتمع آمن. مبادرة من Global Shapers Tanta Hub.</p>
+      </div>
+      <nav aria-labelledby="f1"><h3 id="f1" data-en="Discover">اكتشفي</h3><ul><li><a href="#top" data-en="Home">الرئيسية</a></li><li><a href="about.html" data-en="About us">من نحن</a></li><li><a href="about.html#team" data-en="Team">الفريق</a></li><li><a href="#events" data-en="Events">الفعاليات</a></li><li><a href="#stories" data-soon="stories" data-en="Stories">القصص</a></li></ul></nav>
+      <nav aria-labelledby="f2"><h3 id="f2" data-en="Explore">استكشفي</h3><ul><li><a href="#digital-safety" data-soon="safety" data-en="Digital safety">الأمان الرقمي</a></li><li><a href="#rights" data-soon="rights" data-en="Rights hub">مركز الحقوق</a></li><li><a href="safe-space.html" data-en="Safe space">المساحة الآمنة</a></li><li><a href="opportunities.html" data-en="Opportunities">الفرص</a></li><li><a href="#get-help" data-open-help data-en="Need help">محتاجة مساعدة</a></li></ul></nav>
+      <nav aria-labelledby="f3"><h3 id="f3" data-en="Get involved">شاركي</h3><ul><li><a href="#join-member" data-soon="member" data-en="Member">عضوة</a></li><li><a href="#join-mentor" data-soon="mentor" data-en="Mentor">مرشدة</a></li><li><a href="#join-volunteer" data-soon="volunteer" data-en="Volunteer">متطوعة</a></li><li><a href="#join-partner" data-soon="partner" data-en="Partner">شريك</a></li></ul></nav>
+      <nav aria-labelledby="f4"><h3 id="f4" data-en="Connect">تواصلي</h3><ul><li><a href="#contact" data-soon="contact" data-en="Contact us">تواصلي معنا</a></li><li><a href="#gs" data-soon="gs" lang="en">Global Shapers Tanta</a></li><li><span class="ftr-muted" data-en="Social links after confirmation">روابط السوشيال بعد التأكيد</span></li></ul></nav>
+    </div>
+    <div class="ftr-bottom">
+      <span>© <span id="yr">2026</span> هي Shapes</span>
+      <span><a href="#privacy" data-soon="privacy" data-en="Privacy policy">سياسة الخصوصية</a> · <a href="#terms" data-soon="terms" data-en="Terms">الشروط</a> · <a href="design-system.html" data-en="Design system">نظام التصميم</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="quick-exit" id="quickExit" type="button" aria-label="خروج سريع من الموقع" data-en-aria-label="Quick exit from the site"><svg class="i"><use href="#i-exit"/></svg><span data-en="Quick exit">خروج سريع</span></button>
+<button class="help-fab" id="helpFab" type="button" aria-haspopup="dialog" aria-controls="helpSheet"><span class="hb"><svg class="i"><use href="#i-heart"/></svg></span><span data-en="Need help?">محتاجة مساعدة؟</span></button>
+
+<div class="sheet" id="helpSheet" role="dialog" aria-modal="true" aria-labelledby="help-h">
+  <div class="sheet-box">
+    <div class="sheet-head">
+      <h2 id="help-h" data-en="Need help?">محتاجة مساعدة؟</h2>
+      <button class="x" data-close aria-label="إغلاق" data-en-aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button>
+    </div>
+    <div class="notice"><svg class="i"><use href="#i-info"/></svg><p data-en="<b>This site is not an emergency service and does not replace a professional.</b> If you are in danger right now, call emergency services immediately."><b>الموقع ده مش خدمة طوارئ، ومش بديل عن مختص.</b> لو إنتِ في خطر دلوقتي، كلمي الطوارئ فورًا.</p></div>
+    <div class="nums">
+      <div class="num"><b data-en="122">١٢٢</b><span data-en="Police emergency (Egypt)">شرطة النجدة (مصر)</span></div>
+      <div class="num"><b data-en="123">١٢٣</b><span data-en="Ambulance (Egypt)">الإسعاف (مصر)</span></div>
+    </div>
+    <ul class="help-list">
+      <li><a href="#gh-steps" data-soon="ghSteps"><i class="dia" aria-hidden="true"></i><span data-en="Immediate safety steps">خطوات أمان فورية</span></a></li>
+      <li><a href="#gh-evidence" data-soon="ghEvidence"><i class="dia dia--coral" aria-hidden="true"></i><span data-en="How to preserve evidence">إزاي تحفظي الأدلة</span></a></li>
+      <li><a href="#gh-accounts" data-soon="ghAccounts"><i class="dia dia--teal" aria-hidden="true"></i><span data-en="Secure your accounts and report content">أمّني حساباتك وبلّغي عن المحتوى</span></a></li>
+      <li><a href="#gh-official" data-soon="ghOfficial"><i class="dia dia--violet" aria-hidden="true"></i><span data-en="Official authorities and support contacts">الجهات الرسمية وجهات الدعم</span></a></li>
+    </ul>
+    <button class="btn btn--plum btn--lg" type="button" data-quick-exit><svg class="i"><use href="#i-exit"/></svg><span data-en="Quick exit">خروج سريع</span></button>
+    <p class="tiny" data-en="Press Esc twice in a row to quickly leave any page. Numbers and support contacts are reviewed by the team before launch.">اضغطي Esc مرتين ورا بعض للخروج السريع من أي صفحة. الأرقام وجهات الدعم بيراجعها الفريق قبل الإطلاق.</p>
+  </div>
+</div>
+
+<div class="sheet" id="regSheet" role="dialog" aria-modal="true" aria-labelledby="reg-h">
+  <div class="sheet-box">
+    <div class="sheet-head">
+      <div><h2 id="reg-h" data-en="Register for the event">سجلي في الفعالية</h2></div>
+      <button class="x" data-close aria-label="إغلاق" data-en-aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button>
+    </div>
+    <form id="regForm" novalidate style="display:grid;gap:var(--s-4)">
+      <p id="regEvent" style="font-weight:600"></p>
+      <div class="field"><label for="rName" data-en="Name or nickname">الاسم أو اسم مستعار</label><input id="rName" name="name" autocomplete="nickname" required></div>
+      <div class="field"><label for="rContact" data-en="Mobile number or email">رقم الموبايل أو الإيميل</label><input id="rContact" name="contact" inputmode="email" autocomplete="email" required><span class="hint" data-en="Used only for confirmation and reminders.">بنستخدمه للتأكيد والتذكير بس.</span></div>
+      <fieldset class="field" id="rModeWrap" style="border:0;padding:0;margin:0"><legend style="font-weight:600;font-size:var(--fs-small);margin-bottom:6px" data-en="How will you attend?">هتحضري إزاي؟</legend>
+        <div class="seg"><label><input type="radio" name="mode" value="inperson" checked><span data-en="In person">حضوري</span></label><label><input type="radio" name="mode" value="online"><span data-en="Online">أونلاين</span></label></div>
+      </fieldset>
+      <p id="regErr" role="alert" class="err"></p>
+      <button class="btn btn--lg" type="submit" data-en="Confirm registration">أكدي التسجيل</button>
+      <p class="tiny" data-en="Form fields are provisional until the team confirms them.">حقول الفورم مبدئية لحد ما الفريق يأكدها.</p>
+    </form>
+    <div id="regDone" hidden style="display:grid;gap:var(--s-4);text-align:center;justify-items:center">
+      <span class="ico" style="background:var(--teal);color:var(--plum);border-radius:var(--drop)"><svg class="i" style="width:32px;height:32px"><use href="#i-check"/></svg></span>
+      <h3 style="font-size:var(--fs-h2)" data-en="All set!">تمام، الخطوة دي جاهزة!</h3>
+      <p style="color:var(--ink-soft)" data-en="This is a demo: no data was sent. In the real version you will get a confirmation on the contact you entered.">ده نموذج للعرض: مفيش بيانات اتبعتت. في النسخة الحقيقية هيوصلك التأكيد على وسيلة التواصل اللي كتبتيها.</p>
+      <button class="btn btn--ghost" data-close type="button" data-en="Back to the page">رجوع للصفحة</button>
+    </div>
+  </div>
+</div>
+
+<button class="ai-fab" id="aiFab" type="button" aria-haspopup="dialog" aria-controls="aiPanel" aria-expanded="false">
+  <span class="ai-face"><img src="assets/chars/c05.webp" alt=""></span>
+  <span class="ai-label" data-en="Ask هي">اسألي هي</span>
+</button>
+<section class="ai-panel" id="aiPanel" role="dialog" aria-modal="false" aria-labelledby="ai-h" hidden>
+  <header class="ai-head">
+    <span class="ai-face"><img src="assets/chars/c05.webp" alt=""></span>
+    <div><h2 id="ai-h" data-en="هي assistant">مساعدة هي</h2><p id="aiMode" data-en="Answers from هي's approved info">بترد من معلومات هي المعتمدة</p></div>
+    <button class="x x--light" id="aiClose" aria-label="إغلاق المساعدة" data-en-aria-label="Close assistant"><svg class="i"><use href="#i-x"/></svg></button>
+  </header>
+  <div class="ai-body" id="aiLog" aria-live="polite"></div>
+  <form class="ai-form" id="aiForm">
+    <label for="aiInput" class="sr-only" data-en="Type your question">اكتبي سؤالك</label>
+    <input id="aiInput" autocomplete="off" maxlength="400" placeholder="اكتبي سؤالك هنا…" data-en-placeholder="Type your question…">
+    <button class="ai-send" type="submit" aria-label="إرسال" data-en-aria-label="Send"><svg class="i i-dir"><use href="#i-send"/></svg></button>
+  </form>
+</section>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+<script src="js/assistant.js"></script>
+</body>
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>هي Shapes نظام التصميم</title>
+<meta name="claude:search" content="Design system reference for an Arabic right-to-left women's empowerment website: official colour palette with live contrast checks, Arabic display and UI type scale, signature drop and diamond shapes, spacing and radius tokens, and live component previews such as buttons, chips, cards, event cards, form fields and the help panel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/components.css">
+<style>
+.ds-hero{padding-block:var(--s-7) var(--s-6)}
+.ds-hero h1{font-size:var(--fs-h1)}
+.ds-hero p{font-size:var(--fs-lead);color:var(--ink-soft);max-width:62ch;margin-top:var(--s-3)}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:var(--s-5)}
+.toc a{text-decoration:none}
+.ds-sec{padding-block:var(--s-7);border-top:2px solid var(--line)}
+.ds-sec>h2{font-size:var(--fs-h2);margin-bottom:var(--s-2)}
+.ds-sec>p{color:var(--ink-soft);max-width:70ch;margin-bottom:var(--s-5)}
+.sw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:var(--s-4)}
+.sw{border:2px solid var(--plum);border-radius:var(--r-lg);overflow:hidden;background:var(--white)}
+.sw .c{height:110px;display:flex;align-items:end;padding:12px;font-family:var(--font-display);font-size:1.6rem}
+.sw .m{padding:12px 14px;display:grid;gap:4px;font-size:var(--fs-small)}
+.sw .m code{font-weight:600;direction:ltr;text-align:right}
+.sw .pairs{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.pair{font-size:12px;padding:2px 8px;border-radius:var(--r-pill);font-weight:600;white-space:nowrap}
+.type-row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:var(--s-5);align-items:baseline;padding-block:var(--s-4);border-bottom:1px solid var(--line)}
+.type-row small{color:var(--ink-soft);font-size:var(--fs-micro);direction:ltr;text-align:right}
+.shape-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:var(--s-5)}
+.shape-grid figure{margin:0;display:grid;gap:10px;justify-items:start}
+.shape-grid figcaption{font-size:var(--fs-small);color:var(--ink-soft)}
+.shape-grid figcaption b{color:var(--plum);display:block}
+.scale{display:flex;flex-wrap:wrap;align-items:end;gap:var(--s-4)}
+.scale div{display:grid;gap:6px;justify-items:center;font-size:var(--fs-micro);color:var(--ink-soft)}
+.scale i{display:block;background:var(--violet);border-radius:4px}
+.demo{display:flex;flex-wrap:wrap;gap:var(--s-3);align-items:center;padding:var(--s-5);border-radius:var(--r-lg);background:var(--white);border:1.5px solid var(--line)}
+.demo--dark{background:var(--plum)}
+.comp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-5)}
+.comp-grid h3{font-size:1.15rem;margin-bottom:var(--s-3)}
+.rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-4)}
+.rules ul{margin:0;padding-inline-start:1.2em;display:grid;gap:6px}
+@media (max-width:760px){.comp-grid,.rules{grid-template-columns:minmax(0,1fr)}.type-row{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+</head>
+<body>
+<header class="hdr is-stuck">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/he-shapes-logo.png" alt="هي Shapes" width="480" height="439"></a>
+    <span style="font-family:var(--font-display);font-size:1.3rem">نظام التصميم v0.1</span>
+    <a class="btn btn--sm" href="index.html" style="margin-inline-start:auto">الصفحة الرئيسية</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="ds-hero">
+    <h1>أساس هوية هي Shapes على الويب</h1>
+    <p>الشكل الأساسي مأخوذ من اللوجو نفسه: «القطرة» بثلاث زوايا دائرية وزاوية واحدة حادة، و«النقطتين» الماسيتين بالزعفراني والمرجاني. الألوان هي الباليت الرسمية بدون تعديل. كل القيم موجودة في <code>css/tokens.css</code> وكل المكونات في <code>css/components.css</code>.</p>
+    <nav class="toc" aria-label="أقسام نظام التصميم">
+      <a class="chip chip--line" href="#color">الألوان</a><a class="chip chip--line" href="#type">الخطوط</a><a class="chip chip--line" href="#shape">الأشكال</a><a class="chip chip--line" href="#chars">الشخصيات</a><a class="chip chip--line" href="#space">المسافات والزوايا</a><a class="chip chip--line" href="#comp">المكونات</a><a class="chip chip--line" href="#rules">قواعد الاستخدام</a>
+    </nav>
+  </section>
+
+  <section class="ds-sec" id="color">
+    <h2>الألوان</h2>
+    <p>البرقوقي والبنفسجي هما الهوية، والكريمي هو الأرضية. المرجاني والوردي للدفء، والزعفراني والتركواز للتباين. لون واحد قوي في كل قسم. الشارات تحت كل لون بتتحسب لايف: نسبة التباين مع نص برقوقي وكريمي وأبيض.</p>
+    <div class="sw-grid" id="swatches"></div>
+  </section>
+
+  <section class="ds-sec" id="type">
+    <h2>الخطوط</h2>
+    <p><b>Abd Elrady Pro</b> (Regular و Bold) للعناوين والجمل الكبيرة بس. <b>Alexandria</b> للنصوص والأزرار والقوائم والفورمات. ممنوع خط العناوين في الفقرات الطويلة أو النصوص الصغيرة.</p>
+    <div class="type-row"><small>display · Bold<br>2.6→5.6rem</small><p style="font-family:var(--font-display);font-weight:700;font-size:var(--fs-display);line-height:1.1">هي بتقود</p></div>
+    <div class="type-row"><small>h1 · Bold<br>2.1→3.4rem</small><p style="font-family:var(--font-display);font-weight:700;font-size:var(--fs-h1);line-height:1.15">اكتشفي مساحتك</p></div>
+    <div class="type-row"><small>h2 · Bold<br>1.45→1.95rem</small><p style="font-family:var(--font-display);font-weight:700;font-size:var(--fs-h2)">الأمان الرقمي</p></div>
+    <div class="type-row"><small>display · Regular</small><p style="font-family:var(--font-display);font-weight:400;font-size:var(--fs-h2)">مساحة آمنة من غير أحكام</p></div>
+    <div class="type-row"><small>lead · Alexandria 400<br>1.06→1.25rem</small><p style="font-size:var(--fs-lead)">منصة لكل بنت وست: مهارات وفرص حقيقية، وحقوقك بلغة بسيطة.</p></div>
+    <div class="type-row"><small>body · Alexandria 400<br>16px / 1.8</small><p>نص الفقرات بحجم ١٦ بكسل وارتفاع سطر ١٫٨ عشان الحروف العربية تاخد مساحتها وتتقري بسهولة على الموبايل.</p></div>
+    <div class="type-row"><small>label · Alexandria 600<br>14px</small><p style="font-size:var(--fs-small);font-weight:600">من غير حساب · آخر مراجعة</p></div>
+    <div class="type-row"><small>micro · 13px min</small><p style="font-size:var(--fs-micro);color:var(--ink-soft)">أصغر حجم مسموح بيه ١٣ بكسل.</p></div>
+  </section>
+
+  <section class="ds-sec" id="shape">
+    <h2>الأشكال</h2>
+    <p>نفس الشكل في كل مكان: إطارات الصور، الأيقونات، التواريخ، والبلوكات الكبيرة. الزاوية الحادة دايمًا تحت يمين، زي اللوجو بالظبط.</p>
+    <div class="shape-grid">
+      <figure><div class="drop" style="width:140px;--fill:var(--violet)"></div><figcaption><b>القطرة</b>إطارات الصور والأيقونات. <code>--drop</code></figcaption></figure>
+      <figure><div class="drop drop--tile" style="width:180px;--ar:1.3;--fill:var(--saffron)"></div><figcaption><b>بلاطة القطرة</b>الكروت والبلوكات. <code>--drop-tile</code></figcaption></figure>
+      <figure><div style="display:flex;gap:12px;padding:30px 20px"><i class="dia" style="font-size:44px"></i><i class="dia dia--coral" style="font-size:44px"></i></div><figcaption><b>النقطتين</b>علامات، نقاط القوائم، ترقيم. <code>.dia</code></figcaption></figure>
+      <figure><div style="width:140px;aspect-ratio:1;border-radius:50%;background:var(--teal)"></div><figcaption><b>الدائرة</b>للتنويع في الكولاج فقط.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="ds-sec" id="chars">
+    <h2>الشخصيات</h2>
+    <p>المصدر الرسمي: شيت الشخصيات المعتمد. كل شخصية مقصوصة كصورة منفصلة بخلفية شفافة في <code>assets/chars/c01…c10.webp</code>، وبتتحط جوه إطار القطرة أو بلاطات كولاج الهيرو فوق أي لون من الباليت. ممنوع رسم شخصيات جديدة بستايل مختلف.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:12px"><div class="drop char" style="width:100%;--fill:var(--violet)"><img src="assets/chars/c01.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%"></div><div class="drop char" style="width:100%;--fill:var(--saffron)"><img src="assets/chars/c02.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%"></div><div class="drop char" style="width:100%;--fill:var(--teal)"><img src="assets/chars/c03.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%"></div><div class="drop char" style="width:100%;--fill:var(--coral)"><img src="assets/chars/c04.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%"></div><div class="drop char" style="width:100%;--fill:var(--orchid)"><img src="assets/chars/c05.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%"></div><div class="drop char" style="width:100%;--fill:var(--plum)"><img src="assets/chars/c06.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%"></div><div class="drop char" style="width:100%;--fill:var(--rose)"><img src="assets/chars/c07.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%"></div><div class="drop char" style="width:100%;--fill:var(--violet)"><img src="assets/chars/c08.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%"></div><div class="drop char" style="width:100%;--fill:var(--saffron)"><img src="assets/chars/c09.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%"></div><div class="drop char" style="width:100%;--fill:var(--teal)"><img src="assets/chars/c10.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%"></div></div>
+  </section>
+
+  <section class="ds-sec" id="space">
+    <h2>المسافات والزوايا</h2>
+    <p>شبكة ٤ بكسل. مسافة الأقسام بين ٥٦ و١٢٠ بكسل حسب عرض الشاشة. أقصى عرض للمحتوى ١٢٤٠ بكسل.</p>
+    <div class="scale" id="spaceScale"></div>
+    <div class="scale" style="margin-top:var(--s-6)" id="radiusScale"></div>
+  </section>
+
+  <section class="ds-sec" id="comp">
+    <h2>المكونات</h2>
+    <p>كل مكون هنا شغال بنفس الكود المستخدم في الصفحة الرئيسية.</p>
+    <div class="comp-grid">
+      <div><h3>الأزرار</h3>
+        <div class="demo"><a class="btn" href="#comp">أساسي</a><a class="btn btn--plum" href="#comp">برقوقي</a><a class="btn btn--saffron" href="#comp">زعفراني</a><a class="btn btn--ghost" href="#comp">ثانوي</a><a class="btn btn--sm" href="#comp">صغير</a></div>
+        <div class="demo demo--dark" style="margin-top:8px"><a class="btn btn--saffron" href="#comp">على البرقوقي</a><a class="btn btn--cream" href="#comp">كريمي</a></div>
+      </div>
+      <div><h3>الشارات والروابط</h3>
+        <div class="demo"><span class="chip">افتراضي</span><span class="chip chip--free">من غير حساب</span><span class="chip chip--saffron">جديد</span><span class="chip chip--line">إطار</span><a class="link" href="#comp">رابط نصي <svg class="i" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a></div>
+      </div>
+      <div><h3>كارت</h3>
+        <a class="card" href="#comp"><span class="ico" style="border-radius:var(--drop);background:var(--teal);color:var(--plum)"><svg class="i" viewBox="0 0 24 24" style="width:32px;height:32px"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>الأمان الرقمي</h3><p>إطار برقوقي ٢ بكسل، وظل مسطح بيظهر مع الـ hover.</p><span class="more">ادخلي <svg class="i" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
+      </div>
+      <div><h3>إحصائية (أرقام موثقة فقط)</h3>
+        <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px"><div class="stat"><b>٢٤</b><span>رقم مثال للعرض</span></div><div class="stat"><b class="pending">قريبًا</b><span>رقم لسه بيتراجع</span></div></div>
+      </div>
+      <div><h3>كارت فعالية</h3>
+        <article class="ev"><div class="ev-date"><b>١٧</b><span>ديسمبر</span></div><div class="ev-body"><div><span class="chip chip--cream">ورشة</span></div><h3>عنوان فعالية للعرض</h3><div class="ev-meta"><span>الخميس</span><span>٦:٠٠ م</span><span>أونلاين</span></div><div class="ev-actions"><button class="btn btn--sm" type="button">سجلي من غير حساب</button></div></div></article>
+      </div>
+      <div><h3>حقول الفورم</h3>
+        <div class="demo" style="display:grid;gap:12px">
+          <div class="field"><label for="dsN">الاسم أو اسم مستعار</label><input id="dsN" placeholder="مثال: نور"></div>
+          <div class="seg"><label><input type="radio" name="ds" checked><span>حضوري</span></label><label><input type="radio" name="ds"><span>أونلاين</span></label></div>
+        </div>
+      </div>
+      <div><h3>تنبيه</h3>
+        <div class="notice"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg><p><b>الموقع ده مش خدمة طوارئ.</b> بيظهر في صفحة المساعدة وكل الصفحات الحساسة.</p></div>
+      </div>
+      <div><h3>زر المساعدة الثابت + الخروج السريع</h3>
+        <div class="demo"><button class="help-fab" type="button" style="position:static"><span class="hb"><svg class="i" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg></span>محتاجة مساعدة؟</button><button class="btn btn--plum" type="button">خروج سريع</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ds-sec" id="rules">
+    <h2>قواعد الاستخدام</h2>
+    <div class="rules">
+      <div class="card"><h3>اعملي</h3><ul>
+        <li>نص برقوقي على الزعفراني والتركواز والمرجاني والوردي.</li>
+        <li>نص كريمي على البرقوقي والبنفسجي فقط.</li>
+        <li>لون قوي واحد لكل قسم، والباقي لمسات.</li>
+        <li>صور حقيقية لبنات من المجتمع جوه إطار القطرة.</li>
+        <li>أرقام موثقة بمصدرها وتاريخها، أو «قريبًا».</li>
+      </ul></div>
+      <div class="card"><h3>متعمليش</h3><ul>
+        <li>متعدليش ألوان أو شكل اللوجو، ومتحطيهوش على خلفية غامقة من غير بلاطة كريمي.</li>
+        <li>متكتبيش نص أبيض على المرجاني أو الزعفراني أو التركواز (تباين ضعيف).</li>
+        <li>متستخدميش الوردي كلون أساسي لصفحة كاملة.</li>
+        <li>متخترعيش شركاء أو أرقام أو أرقام تليفونات.</li>
+        <li>متستخدميش خط العناوين في الفقرات.</li>
+      </ul></div>
+    </div>
+    <p class="sample-note">الرسومات الحالية لبنات بدون ملامح هي بديل مؤقت لحد ما توصل صور حقيقية. ضعي الصورة كـ &lt;img&gt; جوه أي <code>.drop</code> وهتاخد الشكل تلقائيًا.</p>
+  </section>
+</main>
+
+<footer class="ftr" style="padding-block:var(--s-6)"><div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px"><span>هي Shapes · نظام التصميم v0.1</span><a href="index.html">رجوع للصفحة الرئيسية</a></div></footer>
+
+<script>
+{
+  const C = [
+    ['plum', '#4B1D72', 'برقوقي', 'الهوية، العناوين، الخلفيات القوية'],
+    ['violet', '#7B3FA8', 'بنفسجي', 'الأزرار الأساسية، الإبراز'],
+    ['orchid', '#B04AA8', 'أوركيد', 'لمسات وزخارف، نص كبير فقط'],
+    ['coral', '#FF6B8B', 'مرجاني', 'زر المساعدة، لمسات تفاعلية'],
+    ['rose', '#FF9CBB', 'وردي', 'خلفيات ناعمة'],
+    ['saffron', '#FFB703', 'زعفراني', 'الانتباه، التركيز'],
+    ['teal', '#2EC4B6', 'تركواز', 'معلومات، تنويع'],
+    ['cream', '#FFF4E6', 'كريمي', 'الأرضية الأساسية']
+  ];
+  const lum = h => { const v = [1, 3, 5].map(i => parseInt(h.substr(i, 2), 16) / 255).map(c => c <= .03928 ? c / 12.92 : ((c + .055) / 1.055) ** 2.4); return .2126 * v[0] + .7152 * v[1] + .0722 * v[2]; };
+  const ratio = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); };
+  const texts = [['برقوقي', '#4B1D72'], ['كريمي', '#FFF4E6'], ['أبيض', '#FFFFFF']];
+  document.getElementById('swatches').innerHTML = C.map(([k, h, n, role]) => {
+    const best = texts.map(([tn, th]) => [tn, th, ratio(h, th)]).filter(t => t[1] !== h);
+    const top = best.reduce((a, b) => b[2] > a[2] ? b : a);
+    const pairs = best.map(([tn, th, r]) => {
+      const tag = r >= 4.5 ? 'AA' : r >= 3 ? 'كبير فقط' : 'ممنوع';
+      return `<span class="pair" style="background:${h};color:${th};box-shadow:inset 0 0 0 1px rgba(75,29,114,.25)">${tn} ${r.toFixed(1)} · ${tag}</span>`;
+    }).join('');
+    return `<div class="sw"><div class="c" style="background:${h};color:${top[1]}">${n}</div><div class="m"><code>--${k} ${h}</code><span>${role}</span><div class="pairs">${pairs}</div></div></div>`;
+  }).join('');
+  const sp = [4, 8, 12, 16, 24, 32, 48, 64, 96, 128];
+  document.getElementById('spaceScale').innerHTML = sp.map((v, i) => `<div><i style="width:${v}px;height:${v}px"></i>s-${i + 1} · ${v}</div>`).join('');
+  const rd = [['sm', 10], ['md', 18], ['lg', 28], ['xl', 44], ['pill', 999]];
+  document.getElementById('radiusScale').innerHTML = rd.map(([n, v]) => `<div><i style="width:84px;height:64px;border-radius:${Math.min(v, 32)}px;background:var(--saffron)"></i>r-${n} · ${v}</div>`).join('');
+}
+</script>
+</body>
+</html>

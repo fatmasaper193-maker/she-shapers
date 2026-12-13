@@ -1,0 +1,88 @@
+/* =========================================================
+   هي Shapes · Design Tokens v0.1
+   Source of truth for colour, type, space, radius, shape.
+   Palette values are the official brand hexes: never edit them.
+   ========================================================= */
+
+@font-face{font-family:"Abd Elrady Pro";src:url("../fonts/AbdElradyPro-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Abd Elrady Pro";src:url("../fonts/AbdElradyPro-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+
+:root{
+  color-scheme:light;
+
+  /* ---- Brand palette (official) ---- */
+  --plum:#4B1D72;
+  --violet:#7B3FA8;
+  --orchid:#B04AA8;
+  --coral:#FF6B8B;
+  --rose:#FF9CBB;
+  --saffron:#FFB703;
+  --teal:#2EC4B6;
+  --cream:#FFF4E6;
+
+  /* ---- Derived tints (mixed from the palette, for surfaces only) ---- */
+  --plum-900:color-mix(in srgb,var(--plum) 82%,#000);
+  --plum-50:color-mix(in srgb,var(--plum) 7%,var(--cream));
+  --violet-100:color-mix(in srgb,var(--violet) 14%,var(--cream));
+  --rose-100:color-mix(in srgb,var(--rose) 30%,var(--cream));
+  --saffron-100:color-mix(in srgb,var(--saffron) 26%,var(--cream));
+  --teal-100:color-mix(in srgb,var(--teal) 22%,var(--cream));
+  --coral-100:color-mix(in srgb,var(--coral) 20%,var(--cream));
+  --white:#fff;
+
+  /* ---- Semantic roles ---- */
+  --bg:var(--cream);
+  --surface:var(--white);
+  --ink:var(--plum);              /* headings + body on light: 12.9:1 on cream */
+  --ink-soft:color-mix(in srgb,var(--plum) 78%,var(--cream)); /* secondary text, >7:1 */
+  --ink-on-dark:var(--cream);
+  --line:color-mix(in srgb,var(--plum) 16%,transparent);
+  --action:var(--violet);         /* primary button: cream text 6.4:1 */
+  --action-hover:var(--plum);
+  --accent:var(--saffron);        /* attention: plum text only */
+  --warm:var(--coral);            /* interactive warmth: plum text only */
+  --info:var(--teal);             /* informational: plum text only */
+  --focus:var(--saffron);
+  --help:var(--coral);
+
+  /* ---- Typography ---- */
+  --font-display:"Abd Elrady Pro","Alexandria",system-ui,sans-serif;
+  --font-ui:"Alexandria","Noto Sans Arabic",system-ui,sans-serif;
+
+  --fs-display:clamp(2.6rem,1.4rem + 5.2vw,5.6rem);  /* hero */
+  --fs-h1:clamp(2.1rem,1.4rem + 2.8vw,3.4rem);        /* section titles */
+  --fs-h2:clamp(1.45rem,1.15rem + 1.1vw,1.95rem);     /* card titles */
+  --fs-h3:1.2rem;
+  --fs-lead:clamp(1.06rem,1rem + .35vw,1.25rem);
+  --fs-body:1rem;          /* 16px */
+  --fs-small:.875rem;      /* 14px, labels */
+  --fs-micro:.8125rem;     /* 13px, minimum */
+
+  --lh-tight:1.15;  /* Arabic display needs more room than Latin 1.05 */
+  --lh-body:1.8;
+
+  /* ---- Space (4px base) ---- */
+  --s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:24px;--s-6:32px;--s-7:48px;--s-8:64px;--s-9:96px;--s-10:128px;
+  --gutter:max(5vw,16px);
+  --section-y:clamp(56px,8vw,120px);
+  --max:1240px;
+
+  /* ---- Radius ---- */
+  --r-sm:10px;--r-md:18px;--r-lg:28px;--r-xl:44px;--r-pill:999px;
+
+  /* ---- Signature shapes (from the logo) ----
+     "drop": the logo's tile, three round corners and one tight corner,
+     kept at the bottom-right exactly like the logo, in every direction. */
+  --drop:50% 50% 14% 50%;
+  --drop-tile:var(--r-xl) var(--r-xl) var(--r-sm) var(--r-xl);
+  --diamond-r:28%;
+
+  /* ---- Elevation (flat, printed feel: offset shadows, no blur) ---- */
+  --lift-1:0 2px 0 var(--line);
+  --lift-2:6px 6px 0 var(--plum);
+  --lift-3:10px 10px 0 var(--plum);
+
+  /* ---- Motion ---- */
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --t-fast:.15s;--t-med:.3s;
+}

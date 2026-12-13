@@ -1,0 +1,106 @@
+/* =========================================================
+   هي Shapes · Blackmail lab page (calm, structured layout)
+   ========================================================= */
+
+.bm-narrow{max-width:880px}
+.bm-sec{padding:clamp(48px,7vw,88px) 0}
+.bm-sec h2{font-family:var(--font-display);font-size:var(--fs-h2);line-height:var(--lh-tight);color:var(--plum);margin:0 0 var(--s-3)}
+.bm-sub{color:var(--ink-soft);margin:0 0 var(--s-6);max-width:60ch}
+
+/* ---------- Hero ---------- */
+.bm-hero{background:var(--teal-100);padding:clamp(28px,5vw,56px) 0 clamp(32px,5vw,56px)}
+.bm-hero .crumbs{margin-bottom:var(--s-4)}
+.bm-hero h1{font-family:var(--font-display);font-size:var(--fs-h1);line-height:var(--lh-tight);color:var(--plum);margin:0 0 var(--s-3)}
+.bm-hero .lead{font-size:var(--fs-lead);color:var(--ink);margin:0 0 var(--s-5);max-width:48ch}
+.bm-nav{display:flex;flex-wrap:wrap;gap:var(--s-2)}
+.bm-nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:var(--r-pill);background:var(--white);color:var(--plum);font-weight:600;text-decoration:none;border:1px solid var(--line);transition:background var(--t-fast) var(--ease)}
+.bm-nav a:hover{background:var(--plum);color:var(--cream)}
+
+
+/* ---------- 2. Steps ---------- */
+.bm-steps{background:var(--white)}
+.steps{list-style:none;margin:var(--s-5) 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:var(--s-7)}
+.steps li{display:flex;gap:var(--s-4);align-items:flex-start;padding:var(--s-5) 0;border-top:1px solid var(--line)}
+.steps .n{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--violet-100);color:var(--plum);font-weight:700}
+.steps li:first-child .n{background:var(--saffron);color:var(--plum)}
+.steps h3{font-size:1.06rem;margin:4px 0 4px;color:var(--ink)}
+.steps p{margin:0;color:var(--ink-soft);font-size:var(--fs-small)}
+
+/* ---------- 3. Help ---------- */
+.hcard{background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);padding:var(--s-5);margin-bottom:var(--s-4)}
+.hcard h3{font-size:1.1rem;margin:0 0 var(--s-3);color:var(--plum)}
+.hcard--urgent{display:flex;align-items:center;justify-content:space-between;gap:var(--s-4);background:var(--coral-100);border-color:transparent}
+.hcard--urgent h3{margin:0 0 2px}
+.hcard--urgent p{margin:0;color:var(--ink-soft)}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:flex;align-items:center;justify-content:space-between;gap:var(--s-4);padding:var(--s-3) 0;border-top:1px solid var(--line)}
+.rows li:first-child{border-top:0;padding-top:0}
+.rows b{display:block;font-weight:600}
+.src{font-size:var(--fs-micro);color:var(--ink-soft)}
+.hact{display:flex;align-items:center;gap:var(--s-2);flex:none}
+.call{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:var(--r-pill);background:var(--plum);color:var(--cream);font-weight:700;font-size:1.05rem;text-decoration:none;letter-spacing:.02em}
+.call:hover{background:var(--violet)}
+.call .i{width:18px;height:18px;fill:currentColor;stroke:none}
+.links{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:var(--s-3)}
+.links a{display:block;height:100%;padding:var(--s-4);border:1px solid var(--line);border-radius:var(--r-md);text-decoration:none;color:var(--ink);transition:border-color var(--t-fast) var(--ease)}
+.links a:hover{border-color:var(--violet)}
+.links b{display:block;color:var(--plum);margin-bottom:4px}
+.links b::after{content:" ↗";font-weight:400}
+.links span{font-size:var(--fs-small);color:var(--ink-soft)}
+.hcard--pending{background:transparent;border-style:dashed}
+.pending{margin:0 0 var(--s-3);padding-inline-start:1.2em;color:var(--ink-soft)}
+.vs{display:inline-block;font-size:var(--fs-micro);font-weight:600;padding:3px 10px;border-radius:var(--r-pill);white-space:nowrap}
+.vs--ok{background:var(--teal-100);color:#0d5e57}
+.vs--tbv{background:var(--saffron-100);color:#7a4d00}
+
+/* ---------- 4. Support form ---------- */
+.bm-form{background:var(--violet-100)}
+.next{list-style:none;margin:0 0 var(--s-6);padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s-3)}
+.next li{display:flex;gap:var(--s-3);align-items:flex-start;font-size:var(--fs-small)}
+.next b{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--plum);color:var(--cream);font-size:.85rem}
+.sform,.sdone{background:var(--white);border-radius:var(--r-lg);padding:clamp(20px,4vw,36px);box-shadow:var(--lift-1)}
+.sform{display:grid;gap:var(--s-4)}
+.demo-note{margin:0;font-size:var(--fs-micro);color:var(--ink-soft);background:var(--cream);padding:8px 12px;border-radius:var(--r-sm)}
+.field{display:grid;gap:6px;border:0;margin:0;padding:0;min-width:0}
+.field label,.field legend{font-weight:600;padding:0;margin-bottom:6px}
+.field input,.field textarea{width:100%;font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:var(--r-md);background:var(--white);color:var(--ink)}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--violet);box-shadow:0 0 0 3px var(--focus)}
+.field textarea{resize:vertical;min-height:96px}
+.field [aria-invalid=true]{border-color:var(--coral)}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s-2)}
+.seg label{position:relative;margin:0}
+.seg input{position:absolute;opacity:0;inset:0}
+.seg span{display:grid;place-items:center;min-height:44px;border:1.5px solid var(--line);border-radius:var(--r-md);font-weight:600;cursor:pointer}
+.seg input:checked+span{background:var(--plum);border-color:var(--plum);color:var(--cream)}
+.seg input:focus-visible+span{box-shadow:0 0 0 3px var(--focus)}
+.hint{margin:0;font-size:var(--fs-small);color:var(--ink-soft)}
+.err{margin:0;font-size:var(--fs-small);color:#b3263f;font-weight:600}
+.check{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.check input{width:20px;height:20px;margin-top:2px;accent-color:var(--plum);flex:none}
+.consent{font-size:var(--fs-small)}
+.sform .btn{justify-self:start}
+.sdone{text-align:center}
+.sdone:focus{outline:none}
+.done-ic{display:inline-grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--teal-100);color:var(--plum);margin-bottom:var(--s-3)}
+.done-ic .i{width:28px;height:28px}
+.sdone h3{font-family:var(--font-display);font-size:var(--fs-h3);color:var(--plum);margin:0 0 var(--s-2)}
+.sdone p{margin:0 auto var(--s-3);max-width:52ch}
+.done-btns{display:flex;flex-wrap:wrap;gap:var(--s-3);justify-content:center;margin-top:var(--s-4)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:760px){
+  .steps,.links,.next{grid-template-columns:1fr}
+  .steps{column-gap:0}
+  .hcard--urgent{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:560px){
+  .rows li{flex-direction:column;align-items:flex-start;gap:var(--s-2)}
+  .sform .btn{justify-self:stretch;justify-content:center}
+}
+@media (max-width:560px){.bm-hero .crumbs{font-size:var(--fs-micro);flex-wrap:wrap;row-gap:4px}.bm-hero .crumbs a,.bm-hero .crumbs span{white-space:nowrap}}
+
+/* ---------- Topic tints (other lab pages) ---------- */
+.bm-hero--coral{background:var(--coral-100)}
+.bm-hero--violet{background:var(--violet-100)}
+.bm-hero--saffron{background:var(--saffron-100)}
+.bm-steps p a{color:var(--plum);font-weight:600}
