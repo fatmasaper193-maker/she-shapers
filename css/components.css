@@ -104,10 +104,11 @@ a.card:hover .more svg{transform:translateX(-5px)}
 .nav a{padding:10px 14px;border-radius:var(--r-pill);text-decoration:none;font-weight:500;font-size:.95rem;white-space:nowrap}
 .nav a:hover{background:var(--plum-50)}
 .nav a[aria-current]{background:var(--plum);color:var(--cream)}
+@media (max-width:1380px){.nav{gap:0}.nav a{padding:10px 11px}}
 .hdr-cta{display:flex;gap:var(--s-2);align-items:center}
 .menu-btn{display:none;margin-inline-start:auto;width:48px;height:48px;border-radius:50%;border:2px solid var(--plum);background:transparent;color:var(--plum);cursor:pointer;place-items:center}
 .menu-btn svg{width:22px;height:22px}
-@media (max-width:1080px){
+@media (max-width:1200px){
   .nav,.hdr-cta .btn--ghost{display:none}
   .menu-btn{display:grid}
   .hdr-cta{order:3}
@@ -215,7 +216,7 @@ a.card:hover .more svg{transform:translateX(-5px)}
 .lang-btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 14px;border-radius:var(--r-pill);border:2px solid transparent;background:var(--plum-50);color:var(--plum);font:600 .92rem var(--font-ui);cursor:pointer}
 .lang-btn:hover{border-color:var(--plum)}
 .lang-btn--dark{background:color-mix(in srgb,var(--cream) 14%,transparent);color:var(--cream)}
-@media (max-width:1080px){.hdr-cta{margin-inline-start:auto}.menu-btn{margin-inline-start:0;order:4}}
+@media (max-width:1200px){.hdr-cta{margin-inline-start:auto}.menu-btn{margin-inline-start:0;order:4}}
 @media (max-width:520px){.hdr-cta{display:flex}.hdr-cta .btn{display:none}}
 
 /* ---------- Direction-aware details ---------- */
