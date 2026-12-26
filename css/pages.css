@@ -211,3 +211,4 @@ fieldset.field legend{font-weight:600;font-size:var(--fs-small);margin-bottom:6p
   .ss-new-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
   .ss-head{margin-bottom:var(--s-4)}
 }
+@media (max-width:720px){.pg-bar .pg-fbtn--icon{width:52px;height:52px;min-height:52px}}
