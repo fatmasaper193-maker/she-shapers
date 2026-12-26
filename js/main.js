@@ -152,7 +152,7 @@
       const blk = document.createElement('div');
       blk.className = 'drawer-acct';
       blk.innerHTML = `<a class="drawer-acct-id" href="account.html">${HEAuth.avatar(me, 'acct-av acct-av--lg')}<div><strong class="acct-full"></strong><span class="acct-mail" dir="ltr">${esc(me.email)}</span>${demoChip}</div></a>
-        <div class="drawer-acct-links">${items.replace(/role="menuitem" /g, '')}</div>`;
+        <div class="drawer-acct-links">${items.replace(/role="menuitem" /g, '').replace(/<a href="account\.html#(profile|settings)">[\s\S]*?<\/a>/g, '')}</div>`;
       const nv = $('nav', dr); if (nv) nv.after(blk); else dr.append(blk);
     });
     const names = () => {
@@ -277,7 +277,7 @@
     try { window.top.location.replace(NEUTRAL); } catch (_) { location.replace(NEUTRAL); }
   };
   window.HEUI.quickExit = quickExit;
-  $('#quickExit').addEventListener('click', quickExit);
+  const qx = $('#quickExit'); if (qx) qx.addEventListener('click', quickExit);
   $$('[data-quick-exit]').forEach(b => b.addEventListener('click', quickExit));
   let escAt = 0;
   document.addEventListener('keydown', e => {

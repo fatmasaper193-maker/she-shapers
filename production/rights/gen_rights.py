@@ -74,7 +74,7 @@ SRC_LIST = [
 SRCS = ''.join(f"""
         <li><a href="{u}" target="_blank" rel="noopener">
           <span class="rt-src-n" aria-hidden="true">{'١٢٣٤'[i]}</span>
-          <span class="rt-src-txt"><small data-en="{e(pub[1])} · for: {e(sec[1])}">{e(pub[0])} · لقسم «{e(sec[0])}»</small><b data-en="{e(t[1])}">{e(t[0])}</b></span>
+          <span class="rt-src-txt"><small><span data-en="{e(pub[1])}">{e(pub[0])}</span><span class="rt-src-sec" data-en=" · for: {e(sec[1])}"> · لقسم «{e(sec[0])}»</span></small><b data-en="{e(t[1])}">{e(t[0])}</b></span>
           <span class="rt-src-open"><span data-en="Open">افتحي</span>{svg(EXT)}</span>
         </a></li>""" for i, (u, pub, t, sec) in enumerate(SRC_LIST))
 
