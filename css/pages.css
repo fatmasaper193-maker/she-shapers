@@ -198,3 +198,16 @@ fieldset.field legend{font-weight:600;font-size:var(--fs-small);margin-bottom:6p
   html.fs-lock,html.fs-lock body{overflow:hidden}
 }
 @media (prefers-reduced-motion:reduce){.pg-fs-box{transition:none}}
+
+/* Safe space: icon actions in the list head */
+.ss-hacts{display:flex;align-items:center;gap:8px;flex:none}
+.ss-tools-gap{margin-top:var(--s-3)}
+@media (min-width:721px){#sFs .pg-fs-body{display:grid;gap:var(--s-3);margin-bottom:var(--s-5)}}
+@media (max-width:720px){
+  .pg-fbtn--icon{width:48px;height:48px;min-height:48px;padding:0;justify-content:center;border-radius:50%}
+  .pg-fbtn--icon .pg-fbadge{position:absolute;top:-4px;inset-inline-end:-4px}
+  .ss-new{width:48px;height:48px;min-height:48px;padding:0;justify-content:center;border-radius:50%}
+  .ss-new .i{width:22px;height:22px}
+  .ss-new-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .ss-head{margin-bottom:var(--s-4)}
+}

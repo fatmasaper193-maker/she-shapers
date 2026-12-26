@@ -96,6 +96,7 @@
 
   $('#sKind').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; state.kind = b.dataset.v; $$('#sKind button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); render(); });
   topics.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; state.topic = b.dataset.v; renderTopics(); render(); });
+  const sClear = $('#sClear'); if (sClear) sClear.addEventListener('click', () => { state.kind = 'all'; state.topic = 'all'; $$('#sKind button').forEach((x, i) => x.setAttribute('aria-pressed', String(i === 0))); renderTopics(); render(); });
 
   /* Compose: rules first (once per visit), then the form. Nothing is stored. */
   const cSheet = $('#cSheet'), cRules = $('#cRules'), cForm = $('#cForm'), cDone = $('#cDone');

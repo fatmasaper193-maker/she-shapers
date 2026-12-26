@@ -111,15 +111,29 @@
   <div class="wrap ss-layout">
     <div>
       <div class="ss-head"><h2 id="list-h" class="pg-h2" data-en="Community discussions">مواضيع المجتمع</h2>
-        <button class="btn btn--sm" type="button" data-compose><svg class="i"><use href="#i-plus"/></svg><span data-en="New topic">موضوع جديد</span></button></div>
+        <div class="ss-hacts">
+          <button class="pg-fbtn pg-fbtn--icon" type="button" data-fs-open aria-controls="sFs" aria-expanded="false" aria-label="فلترة المواضيع" data-en-aria-label="Filter topics"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span class="pg-fbadge" hidden></span></button>
+          <button class="btn btn--sm ss-new" type="button" data-compose aria-label="موضوع جديد" data-en-aria-label="New topic"><svg class="i"><use href="#i-plus"/></svg><span class="ss-new-t" data-en="New topic">موضوع جديد</span></button>
+        </div></div>
       <div class="pg-tools">
-        <div class="pg-tabs" role="group" aria-label="نوع الموضوع" data-en-aria-label="Topic kind" id="sKind">
-          <button type="button" data-v="all" aria-pressed="true" data-en="All">الكل</button>
-          <button type="button" data-v="ask" aria-pressed="false" data-en="Questions">أسئلة</button>
-          <button type="button" data-v="share" aria-pressed="false" data-en="Experiences">تجارب</button>
+        <div class="pg-fsheet" id="sFs" role="dialog" aria-modal="true" aria-labelledby="sFs-h" data-fs-clear="sClear">
+          <div class="pg-fs-box">
+            <div class="pg-fs-head"><h3 id="sFs-h" data-en="Filter topics">فلترة المواضيع</h3><button class="x" type="button" data-fs-close aria-label="إغلاق" data-en-aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></div>
+            <div class="pg-fs-body">
+              <div class="pg-filter"><span class="pg-flabel" id="fl-skind" data-en="Kind">النوع</span>
+              <div class="pg-tabs" role="group" aria-labelledby="fl-skind" id="sKind">
+                <button type="button" data-v="all" aria-pressed="true" data-en="All">الكل</button>
+                <button type="button" data-v="ask" aria-pressed="false" data-en="Questions">أسئلة</button>
+                <button type="button" data-v="share" aria-pressed="false" data-en="Experiences">تجارب</button>
+              </div></div>
+              <div class="pg-filter"><span class="pg-flabel" id="fl-stopic" data-en="Topic">الموضوع</span>
+              <div class="pg-tabs" role="group" aria-labelledby="fl-stopic" id="sTopic"></div></div>
+            </div>
+            <div class="pg-fs-foot"><button class="btn btn--ghost" type="button" data-fs-reset data-en="Clear">امسحي</button><button class="btn" type="button" data-fs-close data-en="Show results">اعرضي النتايج</button></div>
+          </div>
         </div>
-        <div class="pg-chips" role="group" aria-label="الموضوع" data-en-aria-label="Topic" id="sTopic"></div>
       </div>
+      <button class="pg-clear" type="button" id="sClear" hidden data-en="Clear filters">امسحي الفلاتر</button>
       <ul class="ss-list" id="sList"></ul>
     </div>
     <aside class="ss-side">
