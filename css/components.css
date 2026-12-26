@@ -260,14 +260,29 @@ a.card:hover .more svg{transform:translateX(-5px)}
 .acct-menu .acct-logout .acct-ic{color:#a3243b}
 .hdr-cta a.btn[hidden],.drawer a[hidden]{display:none!important}
 /* Drawer account block (mobile) */
-.drawer-acct{display:grid;gap:10px;padding:16px;border-radius:var(--r-lg);background:color-mix(in srgb,var(--cream) 10%,transparent);border:1px solid color-mix(in srgb,var(--cream) 22%,transparent)}
-.drawer-acct-id{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--cream)}
-.drawer-acct-id strong{font-size:1.15rem}
-.drawer-acct .acct-mail{color:color-mix(in srgb,var(--cream) 80%,transparent)}
+.drawer-acct{display:grid;gap:4px;margin-top:4px}
+.drawer-acct-id{display:flex;gap:14px;align-items:center;padding:12px 14px;border-radius:var(--r-md);background:color-mix(in srgb,var(--cream) 9%,transparent);text-decoration:none;color:var(--cream)}
+.drawer-acct-id strong{font-size:1.05rem}
+.drawer-acct .acct-mail{color:color-mix(in srgb,var(--cream) 75%,transparent)}
 .drawer-acct .acct-av{box-shadow:0 0 0 2px var(--plum),0 0 0 4px var(--saffron)}
-.drawer-acct-links{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.drawer-acct-links a,.drawer-acct-links button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 12px;border-radius:var(--r-pill);border:1.5px solid color-mix(in srgb,var(--cream) 40%,transparent);background:none;color:var(--cream);font:600 var(--fs-small) var(--font-ui);text-decoration:none;cursor:pointer}
+.drawer-acct .acct-av--lg{width:44px;height:44px;font-size:1.2rem}
+.drawer-acct-links{display:grid}
+.drawer-acct-links a,.drawer-acct-links button{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:6px 14px;border:0;border-bottom:1px solid color-mix(in srgb,var(--cream) 14%,transparent);background:none;color:var(--cream);font:600 1rem var(--font-ui);text-decoration:none;text-align:start;cursor:pointer}
+.drawer-acct-links a::after{content:"";margin-inline-start:auto;width:8px;height:8px;border-bottom:2px solid currentColor;border-left:2px solid currentColor;transform:rotate(45deg);opacity:.6}
+[dir=ltr] .drawer-acct-links a::after{transform:rotate(-135deg)}
 .drawer-acct-links .acct-ic{color:var(--saffron)}
-.drawer-acct-links .acct-logout{grid-column:1/-1;background:var(--cream);color:var(--plum);border-color:var(--cream)}
-.drawer-acct-links .acct-logout .acct-ic{color:var(--plum)}
+.drawer-acct-links .acct-logout{border-bottom:0;color:#ffb3c1}
+.drawer-acct-links .acct-logout .acct-ic{color:#ffb3c1}
+.drawer-acct-links a:focus-visible,.drawer-acct-links button:focus-visible,.drawer-acct-id:focus-visible{outline:3px solid var(--saffron);outline-offset:-3px;border-radius:var(--r-sm)}
+@media (max-width:640px){.acct-menu{position:fixed;top:calc(var(--hdr-h,76px) + 6px);inset-inline:12px;width:auto}}
 @media (max-width:640px){.acct-name,.acct-chev{display:none}.acct-btn,[dir=rtl] .acct-btn{padding:4px;min-height:48px;min-width:48px;justify-content:center}}
+
+/* Sheets: title + close stay fixed, only the content scrolls */
+.sheet-box{overscroll-behavior:contain}
+.sheet-head{position:sticky;top:calc(-1 * var(--s-6));z-index:3;margin:calc(-1 * var(--s-6)) calc(-1 * var(--s-6)) 0;padding:var(--s-6) var(--s-6) var(--s-3);background:var(--cream);border-bottom:1px solid transparent;align-items:center}
+.sheet-head.is-stuck{border-bottom-color:var(--line);box-shadow:0 8px 14px -12px color-mix(in srgb,var(--plum) 45%,transparent)}
+@media (max-width:560px){.sheet-box{padding:var(--s-5)}.sheet-head{top:calc(-1 * var(--s-5));margin:calc(-1 * var(--s-5)) calc(-1 * var(--s-5)) 0;padding:var(--s-5) var(--s-5) var(--s-3)}}
+
+/* Selects: arrow sits inside the field, away from the edge */
+select:not([multiple]){-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234B1D72' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E")!important;background-repeat:no-repeat!important;background-size:18px 18px!important;background-position:left 16px center!important;padding-left:46px!important;padding-right:16px!important;text-overflow:ellipsis}
+[dir=ltr] select:not([multiple]){background-position:right 16px center!important;padding-right:46px!important;padding-left:16px!important}

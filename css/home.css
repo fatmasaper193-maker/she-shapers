@@ -127,7 +127,7 @@ a.space:hover{box-shadow:-6px 6px 0 var(--saffron)}
 .ev-promo .art{margin-top:auto;display:flex;align-items:end;gap:8px;justify-content:center;padding-top:var(--s-4)}
 .ev-promo .art .drop{width:46%;border:2px solid var(--plum)}
 @media (max-width:960px){.ev-layout{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:520px){.ev{grid-template-columns:minmax(0,1fr)}.ev-date{width:auto;aspect-ratio:auto;border-radius:var(--r-md);display:flex;gap:10px;align-items:baseline;justify-content:start;padding:10px 16px;place-content:normal}.ev-date b{font-size:1.8rem}}
+@media (max-width:520px){.ev{grid-template-columns:minmax(0,1fr);gap:14px;padding:18px}.ev-date{width:76px;justify-self:start}.ev-date b{font-size:1.75rem}.ev-date span{font-size:.72rem}}
 
 /* ---------- Final CTA ---------- */
 .final{overflow:hidden}

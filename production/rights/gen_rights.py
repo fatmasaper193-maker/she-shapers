@@ -63,6 +63,21 @@ def sit_group(key, h, ac, items):
 def vs(ok):
     return '<span class="vs vs--ok" data-en="Team to confirm">الفريق يأكده</span>' if ok else '<span class="vs vs--tbv" data-en="To be verified">بانتظار التحقق</span>'
 
+
+SRCI = '<path d="M5 4h10l4 4v12H5z"/><path d="M15 4v4h4M8.5 12h7M8.5 15h7M8.5 18h4"/>'
+SRC_LIST = [
+ ('https://ar.wikisource.org/wiki/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1_%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9_%D9%85%D8%B5%D8%B1_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9_(2014)', ('ويكي مصدر', 'Wikisource'), ('دستور جمهورية مصر العربية ٢٠١٤، المادتين ١١ و٥٣', 'Constitution of the Arab Republic of Egypt (2014), Articles 11 and 53'), ('حقوق أساسية', 'Basic rights')),
+ ('https://www.cairomubasher.com/262764', ('القاهرة مباشر', 'Cairo Mubasher'), ('مشروع قانون الأحوال الشخصية الجديد', 'The new personal status law bill'), ('قوانين بتتغير', 'Changing laws')),
+ ('https://www.elnabaa.net/1195999', ('النبأ', 'El Nabaa'), ('تأجيل تطبيق قانون الإجراءات الجنائية لأكتوبر ٢٠٢٧', 'Criminal Procedure Law postponed to October 2027'), ('قوانين بتتغير', 'Changing laws')),
+ ('https://she-shapes.globalshapershubs.world/rights', ('موقع هي الحالي', 'Current هي site'), ('صفحة الحقوق الحالية: الأرقام والمواضيع', 'Current rights page: contacts and topics'), ('تروحي فين', 'Where to go')),
+]
+SRCS = ''.join(f"""
+        <li><a href="{u}" target="_blank" rel="noopener">
+          <span class="rt-src-n" aria-hidden="true">{'١٢٣٤'[i]}</span>
+          <span class="rt-src-txt"><small data-en="{e(pub[1])} · for: {e(sec[1])}">{e(pub[0])} · لقسم «{e(sec[0])}»</small><b data-en="{e(t[1])}">{e(t[0])}</b></span>
+          <span class="rt-src-open"><span data-en="Open">افتحي</span>{svg(EXT)}</span>
+        </a></li>""" for i, (u, pub, t, sec) in enumerate(SRC_LIST))
+
 MAIN = f'''<main id="main">
 
 <section class="rt-hero" id="top" aria-labelledby="rt-h">
@@ -148,42 +163,52 @@ MAIN = f'''<main id="main">
       <p class="rt-sub" data-en="Numbers are shown as they appear on the current هي rights page and are being verified with the team.">الأرقام زي ما هي على صفحة الحقوق الحالية في موقع هي، والفريق بيراجعها.</p>
     </div>
     <div class="rt-contacts">
-      <article class="rt-c rt-c--main">
-        <div class="rt-c-top"><div><small data-en="National Council for Women">المجلس القومي للمرأة</small><h3 data-en="Women's Complaints Office">مكتب شكاوى المرأة</h3></div>{vs(True)}</div>
+      <article class="rt-c" style="--ac:var(--violet)">
+        <div class="rt-c-top"><span class="rt-c-ico">{svg(IC['scale'])}</span>{vs(True)}</div>
+        <div class="rt-c-id"><small data-en="National Council for Women">المجلس القومي للمرأة</small><h3 data-en="Women's Complaints Office">مكتب شكاوى المرأة</h3></div>
+        <ul class="rt-facts">
+          <li>{svg(IC['user'])}<span><b data-en="For:">لمين:</b> <span data-en="Egyptian women over 18">المصريات فوق ١٨ سنة</span></span></li>
+          <li>{svg(IC['check'])}<span><b data-en="Offers:">بيقدّم:</b> <span data-en="Legal and social advice, initial psychological support, volunteer lawyers">استشارة قانونية واجتماعية، دعم نفسي أولي، ومحاميين متطوعين</span></span></li>
+          <li>{svg(IC['clock'])}<span><b data-en="Hours:">المواعيد:</b> <span data-en="Every day, 9 AM to 9 PM">كل يوم من ٩ الصبح لـ ٩ بالليل</span> <span class="rt-tbv" data-en="(to be verified)">(بانتظار التحقق)</span></span></li>
+        </ul>
         <div class="rt-c-acts">
           <a class="rt-call" href="tel:15115" dir="ltr">{svg(PHONE)}15115</a>
           <a class="rt-call rt-call--soft" href="https://wa.me/201007525600" target="_blank" rel="noopener" dir="ltr">{svg(IC['wa'])}01007525600<span class="sr-only" data-en="WhatsApp (opens in a new tab)">واتساب (بيفتح في تبويب جديد)</span></a>
         </div>
+      </article>
+      <article class="rt-c" style="--ac:var(--coral)">
+        <div class="rt-c-top"><span class="rt-c-ico">{svg(IC['street'])}</span>{vs(False)}</div>
+        <div class="rt-c-id"><small data-en="Immediate danger">طوارئ</small><h3 data-en="Police emergency">شرطة النجدة</h3></div>
         <ul class="rt-facts">
-          <li>{svg(IC['clock'])}<span data-en="Every day, 9 AM to 9 PM">كل يوم من ٩ الصبح لـ ٩ بالليل</span> {vs(False)}</li>
-          <li>{svg(IC['user'])}<span data-en="For Egyptian women over 18">للمصريات فوق ١٨ سنة</span></li>
-          <li>{svg(IC['check'])}<span data-en="Legal and social advice, initial psychological support, volunteer lawyers">استشارة قانونية واجتماعية، دعم نفسي أولي، ومحاميين متطوعين</span></li>
+          <li>{svg(IC['user'])}<span><b data-en="For:">لمين:</b> <span data-en="Anyone in immediate danger">أي حد في خطر دلوقتي</span></span></li>
+          <li>{svg(IC['check'])}<span><b data-en="When:">إمتى:</b> <span data-en="If you are in danger right now">لو إنتِ في خطر دلوقتي</span></span></li>
         </ul>
+        <div class="rt-c-acts"><a class="rt-call" href="tel:122" dir="ltr">{svg(PHONE)}122</a></div>
       </article>
-      <article class="rt-c rt-c--urgent">
-        <div class="rt-c-top"><div><small data-en="Immediate danger">في خطر دلوقتي</small><h3 data-en="Police emergency">شرطة النجدة</h3></div>{vs(False)}</div>
-        <a class="rt-call" href="tel:122" dir="ltr">{svg(PHONE)}122</a>
-        <p data-en="If you are in danger right now.">لو إنتِ في خطر دلوقتي.</p>
-      </article>
-      <article class="rt-c">
-        <div class="rt-c-top"><div><small data-en="Under 18">أقل من ١٨ سنة</small><h3 data-en="Child Helpline">خط نجدة الطفل</h3></div>{vs(False)}</div>
-        <a class="rt-call" href="tel:16000" dir="ltr">{svg(PHONE)}16000</a>
-        <p data-en="For anyone under 18, or to report harm to a child.">لأي حد أقل من ١٨ سنة، أو للإبلاغ عن أذى لطفل.</p>
+      <article class="rt-c" style="--ac:var(--teal)">
+        <div class="rt-c-top"><span class="rt-c-ico">{svg(IC['girl'])}</span>{vs(False)}</div>
+        <div class="rt-c-id"><small data-en="Children and teens">للأطفال والمراهقين</small><h3 data-en="Child Helpline">خط نجدة الطفل</h3></div>
+        <ul class="rt-facts">
+          <li>{svg(IC['user'])}<span><b data-en="For:">لمين:</b> <span data-en="Anyone under 18">أي حد أقل من ١٨ سنة</span></span></li>
+          <li>{svg(IC['check'])}<span><b data-en="When:">إمتى:</b> <span data-en="To get help, or to report harm to a child">عشان تطلبي مساعدة، أو تبلّغي عن أذى لطفل</span></span></li>
+        </ul>
+        <div class="rt-c-acts"><a class="rt-call" href="tel:16000" dir="ltr">{svg(PHONE)}16000</a></div>
       </article>
     </div>
-    <p class="rt-note" data-en="This information is for awareness and doesn't replace advice from a lawyer.">المعلومات دي للتوعية، وماتغنيش عن استشارة محامي.</p>
+    <p class="rt-note">{svg(IC['scale'])}<span data-en="This information is for awareness and doesn't replace advice from a lawyer.">المعلومات دي للتوعية، وماتغنيش عن استشارة محامي.</span></p>
   </div>
 </section>
 
 <section class="rt-sec rt-sources" id="sources" aria-labelledby="src-h">
   <div class="wrap">
-    <h2 id="src-h" data-en="Sources">المصادر</h2>
-    <ul>
-      <li><a href="https://ar.wikisource.org/wiki/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1_%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9_%D9%85%D8%B5%D8%B1_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9_(2014)" target="_blank" rel="noopener"><span data-en="Constitution of the Arab Republic of Egypt (2014), Articles 11 and 53 · Wikisource">دستور جمهورية مصر العربية ٢٠١٤، المادتين ١١ و٥٣ · ويكي مصدر</span>{svg(EXT)}</a></li>
-      <li><a href="https://www.cairomubasher.com/262764" target="_blank" rel="noopener"><span data-en="Personal status law bill · Cairo Mubasher">مشروع قانون الأحوال الشخصية · القاهرة مباشر</span>{svg(EXT)}</a></li>
-      <li><a href="https://www.elnabaa.net/1195999" target="_blank" rel="noopener"><span data-en="Postponement of the Criminal Procedure Law to October 2027 · El Nabaa">تأجيل تطبيق قانون الإجراءات الجنائية لأكتوبر ٢٠٢٧ · النبأ</span>{svg(EXT)}</a></li>
-      <li><a href="https://she-shapes.globalshapershubs.world/rights" target="_blank" rel="noopener"><span data-en="Current هي rights page (contacts and topics)">صفحة الحقوق الحالية على موقع هي (الأرقام والمواضيع)</span>{svg(EXT)}</a></li>
-    </ul>
+    <div class="rt-src-box">
+      <div class="rt-src-head">
+        <span class="rt-src-ico">{svg(SRCI)}</span>
+        <div><h2 id="src-h" data-en="Sources">المصادر</h2><p data-en="Where the information on this page comes from. Each link opens the original source.">المعلومات اللي في الصفحة دي جاية منين. كل لينك بيفتح المصدر الأصلي.</p></div>
+      </div>
+      <ol class="rt-srcs">{SRCS}
+      </ol>
+    </div>
   </div>
 </section>
 </main>'''

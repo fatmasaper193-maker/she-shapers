@@ -153,7 +153,7 @@
       blk.className = 'drawer-acct';
       blk.innerHTML = `<a class="drawer-acct-id" href="account.html">${HEAuth.avatar(me, 'acct-av acct-av--lg')}<div><strong class="acct-full"></strong><span class="acct-mail" dir="ltr">${esc(me.email)}</span>${demoChip}</div></a>
         <div class="drawer-acct-links">${items.replace(/role="menuitem" /g, '')}</div>`;
-      const top = $('.drawer-top', dr); if (top) top.after(blk); else dr.prepend(blk);
+      const nv = $('nav', dr); if (nv) nv.after(blk); else dr.append(blk);
     });
     const names = () => {
       const cur = HEAuth.user(); if (cur) Object.assign(me, cur);
@@ -391,4 +391,26 @@
   const yr = () => { $('#yr').textContent = window.HE.num(new Date().getFullYear()); };
   yr();
   window.HE.onChange(yr);
+  /* Sheets: show a divider under the fixed title once content scrolls */
+  $$('.sheet-box').forEach(bx => bx.addEventListener('scroll', () => { const h = $('.sheet-head', bx); if (h) h.classList.toggle('is-stuck', bx.scrollTop > 4); }, { passive: true }));
+  /* Mobile filter sheets (events, opportunities): open from the "Filters" button */
+  $$('[data-fs-open]').forEach(btn => {
+    const fs = document.getElementById(btn.getAttribute('aria-controls')); if (!fs) return;
+    const badge = $('.pg-fbadge', btn), body = $('.pg-fs-body', fs);
+    const active = () => $$('.pg-tabs', body).filter(g => { const f = $('button', g); return f && f.getAttribute('aria-pressed') !== 'true'; }).length
+      + $$('.pg-chips button[aria-pressed=true]', body).length;
+    const sync = () => { const n = active(); badge.hidden = !n; badge.textContent = window.HE.num(n); };
+    const open = () => { fs.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); document.documentElement.classList.add('fs-lock'); setTimeout(() => { const c = $('[data-fs-close]', fs); if (c) c.focus(); }, 60); };
+    const close = () => { if (!fs.classList.contains('open')) return; fs.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); document.documentElement.classList.remove('fs-lock'); btn.focus(); };
+    btn.addEventListener('click', open);
+    fs.addEventListener('click', e => {
+      if (e.target === fs || e.target.closest('[data-fs-close]')) close();
+      else if (e.target.closest('[data-fs-reset]')) { const c = document.getElementById(fs.dataset.fsClear); if (c) c.click(); }
+      setTimeout(sync, 0);
+    });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+    document.addEventListener('click', e => { if (e.target.closest('.pg-clear')) setTimeout(sync, 0); });
+    window.matchMedia('(min-width:721px)').addEventListener('change', m => { if (m.matches) close(); });
+    sync();
+  });
 }

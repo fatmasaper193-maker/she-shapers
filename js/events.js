@@ -8,9 +8,10 @@
     en: { count: n => n === 1 ? '1 event' : `${n} events`, empty: 'No events match these filters. Try "Any time" or "All".' }
   };
   const up = D.filter(e => !e.past).sort((a, b) => a.in - b.in), past = D.filter(e => e.past).sort((a, b) => b.in - a.in);
-  const state = { type: 'all', date: 'all', mode: 'all' };
+  const state = { type: 'all', date: 'all', mode: 'all', q: '' };
   const list = $('#eList'), pastList = $('#pList'), count = $('#eCount'), clear = $('#eClear');
-  const match = e => (state.type === 'all' || e.type === state.type) &&
+  const hasQ = e => !state.q || ['ar', 'en'].some(l => (e[l].t + ' ' + e[l].place + ' ' + e[l].sum).toLowerCase().includes(state.q.toLowerCase()));
+  const match = e => hasQ(e) && (state.type === 'all' || e.type === state.type) &&
     (state.mode === 'all' || e.mode.includes(state.mode)) &&
     (state.date === 'all' || (state.date === 'week' ? e.in <= 7 : state.date === 'month' ? e.in <= 30 : e.in > 30));
 
@@ -40,7 +41,7 @@
   const render = () => {
     const rows = up.filter(match);
     count.textContent = C[L()].count(rows.length);
-    clear.hidden = state.type === 'all' && state.date === 'all' && state.mode === 'all';
+    clear.hidden = state.type === 'all' && state.date === 'all' && state.mode === 'all' && !state.q;
     list.innerHTML = rows.length ? rows.map(card).join('') : `<p class="pg-empty">${esc(C[L()].empty)}</p>`;
     pastList.innerHTML = past.map(card).join('');
   };
@@ -48,9 +49,10 @@
     const b = ev.target.closest('button'); if (!b) return;
     state[key] = b.dataset.v; $$('button', $(id)).forEach(x => x.setAttribute('aria-pressed', String(x === b))); render();
   });
+  let qT; const qIn = $('#eQ'); if (qIn) qIn.addEventListener('input', e => { clearTimeout(qT); qT = setTimeout(() => { state.q = e.target.value.trim(); render(); }, 120); });
   bindTabs('#eType', 'type'); bindTabs('#eDate', 'date'); bindTabs('#eMode', 'mode');
   clear.addEventListener('click', () => {
-    Object.keys(state).forEach(k => state[k] = 'all');
+    Object.keys(state).forEach(k => state[k] = 'all'); state.q = ''; const qi = $('#eQ'); if (qi) qi.value = '';
     ['#eType', '#eDate', '#eMode'].forEach(id => $$('button', $(id)).forEach((x, i) => x.setAttribute('aria-pressed', String(i === 0))));
     render();
   });
