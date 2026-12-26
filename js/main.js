@@ -102,6 +102,9 @@
   $$('a[data-soon]').forEach(a => { if (ROLES[a.dataset.soon]) relink(a, 'join.html?role=' + a.dataset.soon); });
   $$('a[data-soon="events"]').forEach(a => relink(a, 'events.html'));
   $$('a[data-soon="rights"]').forEach(a => relink(a, 'rights.html'));
+  $$('a[data-soon="safety"]').forEach(a => relink(a, 'labs.html'));
+  $$('a[data-soon="safe"]').forEach(a => relink(a, 'safe-space.html'));
+  $$('a[data-soon="opps"]').forEach(a => relink(a, 'opportunities.html'));
   $$('.nav a, .drawer nav a, .ftr a').forEach(a => {
     const h = a.getAttribute('href') || '';
     if (a.dataset.en === 'Events' && /(^|index\.html)#events$/.test(h)) relink(a, 'events.html');
