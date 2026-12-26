@@ -116,16 +116,17 @@
     </div>
     <div class="pg-tools">
       
-      <div class="pg-tabs" role="group" aria-label="نوع الفرصة" data-en-aria-label="Opportunity type" id="oType">
-        <button type="button" data-v="all" aria-pressed="true" data-en="All">الكل</button>
-        <button type="button" data-v="job" aria-pressed="false" data-en="Jobs">وظائف</button>
-        <button type="button" data-v="training" aria-pressed="false" data-en="Trainings">تدريبات</button>
-        <button type="button" data-v="grant" aria-pressed="false" data-en="Grants">منح</button>
-      </div>
       <div class="pg-fsheet" id="oFs" role="dialog" aria-modal="true" aria-labelledby="oFs-h" data-fs-clear="oClear">
         <div class="pg-fs-box">
           <div class="pg-fs-head"><h3 id="oFs-h" data-en="Filter opportunities">فلترة الفرص</h3><button class="x" type="button" data-fs-close aria-label="إغلاق" data-en-aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></div>
           <div class="pg-fs-body">
+            <div class="pg-filter"><span class="pg-flabel" id="fl-otype" data-en="Type">النوع</span>
+            <div class="pg-tabs" role="group" aria-labelledby="fl-otype" id="oType">
+        <button type="button" data-v="all" aria-pressed="true" data-en="All">الكل</button>
+        <button type="button" data-v="job" aria-pressed="false" data-en="Jobs">وظائف</button>
+        <button type="button" data-v="training" aria-pressed="false" data-en="Trainings">تدريبات</button>
+        <button type="button" data-v="grant" aria-pressed="false" data-en="Grants">منح</button>
+      </div></div>
             <div class="pg-filter"><span class="pg-flabel" id="fl-flags" data-en="What suits you">اللي يناسبك</span>
             <div class="pg-chips" role="group" aria-label="فلاتر" data-en-aria-label="Filters" id="oFlags">
         <button type="button" data-f="remote" aria-pressed="false" data-en="Remote">عن بُعد</button>
